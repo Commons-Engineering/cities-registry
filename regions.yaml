@@ -1,0 +1,19 @@
+regions:
+  mena:
+    name: MENA
+    city_count: 562
+  asia-pacific:
+    name: ASIA-PACIFIC
+    city_count: 2593
+  europe:
+    name: EUROPE
+    city_count: 967
+  africa:
+    name: AFRICA
+    city_count: 641
+  americas:
+    name: AMERICAS
+    city_count: 1331
+total_cities: 6094
+source: GeoNames cities15000 (CC-BY-4.0)
+built_with: Commons-Engineering/cities-registry
