@@ -256,6 +256,21 @@
   timezone: America/New_York
   primary_lang: en
   aliases: []
+- slug: albuquerque
+  geonameid: '5454711'
+  name: Albuquerque
+  name_en: Albuquerque
+  asciiname: Albuquerque
+  country: US
+  country_name: United States
+  admin1: NM
+  region: americas
+  population: 564559
+  lat: 35.0845
+  lng: -106.6511
+  timezone: America/Denver
+  primary_lang: en
+  aliases: []
 - slug: alexandria-us
   geonameid: '4744091'
   name: Alexandria
@@ -855,7 +870,7 @@
   lat: 18.7702
   lng: -72.5123
   timezone: America/Port-au-Prince
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: arequipa
   geonameid: '3947322'
@@ -1732,21 +1747,6 @@
   timezone: America/Sao_Paulo
   primary_lang: en
   aliases: []
-- slug: big-apple
-  geonameid: '5128581'
-  name: Big Apple
-  name_en: Big Apple
-  asciiname: New York City
-  country: US
-  country_name: United States
-  admin1: NY
-  region: americas
-  population: 8804190
-  lat: 40.7143
-  lng: -74.006
-  timezone: America/New_York
-  primary_lang: en
-  aliases: []
 - slug: billings-metropolitan-area
   geonameid: '5640350'
   name: Billings Metropolitan Area
@@ -1865,21 +1865,6 @@
   population: 2316841
   lat: 40.6815
   lng: -73.8365
-  timezone: America/New_York
-  primary_lang: en
-  aliases: []
-- slug: borough-of-staten-island
-  geonameid: '5139568'
-  name: Borough of Staten Island
-  name_en: Borough of Staten Island
-  asciiname: Staten Island
-  country: US
-  country_name: United States
-  admin1: NY
-  region: americas
-  population: 468730
-  lat: 40.5623
-  lng: -74.1399
   timezone: America/New_York
   primary_lang: en
   aliases: []
@@ -2831,7 +2816,7 @@
   lat: 19.7594
   lng: -72.1981
   timezone: America/Port-au-Prince
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: capao-redondo
   geonameid: '11962376'
@@ -2996,7 +2981,7 @@
   lat: 18.5411
   lng: -72.3992
   timezone: America/Port-au-Prince
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: carrollton
   geonameid: '4679195'
@@ -3149,6 +3134,21 @@
   timezone: America/Sao_Paulo
   primary_lang: en
   aliases: []
+- slug: catamarca
+  geonameid: '3837702'
+  name: Catamarca
+  name_en: Catamarca
+  asciiname: Catamarca
+  country: AR
+  country_name: Argentina
+  admin1: '02'
+  region: americas
+  population: 159139
+  lat: -28.4696
+  lng: -65.7852
+  timezone: America/Argentina/Catamarca
+  primary_lang: en
+  aliases: []
 - slug: catanduva
   geonameid: '3466692'
   name: Catanduva
@@ -3224,6 +3224,22 @@
   timezone: America/Sao_Paulo
   primary_lang: en
   aliases: []
+- slug: cd-madero
+  geonameid: '3530594'
+  name: Cd Madero
+  name_en: Ciudad Madero
+  asciiname: Ciudad Madero
+  country: MX
+  country_name: Mexico
+  admin1: '28'
+  region: americas
+  population: 197216
+  lat: 22.2475
+  lng: -97.8367
+  timezone: America/Monterrey
+  primary_lang: es
+  aliases:
+  - ciudad-madero
 - slug: cedar-rapids
   geonameid: '4850751'
   name: Cedar Rapids
@@ -3523,21 +3539,6 @@
   lng: -121.8375
   timezone: America/Los_Angeles
   primary_lang: en
-  aliases: []
-- slug: chicoloapan
-  geonameid: '3530937'
-  name: Chicoloapan
-  name_en: Chicoloapan
-  asciiname: Chicoloapan
-  country: MX
-  country_name: Mexico
-  admin1: '15'
-  region: americas
-  population: 172919
-  lat: 19.4169
-  lng: -98.902
-  timezone: America/Mexico_City
-  primary_lang: es
   aliases: []
 - slug: chihuahua
   geonameid: '4014338'
@@ -3918,22 +3919,6 @@
   primary_lang: es
   aliases:
   - guatemala-city
-- slug: ciudad-de-los-anjeles
-  geonameid: '3882428'
-  name: Ciudad de Los Anjeles
-  name_en: Los Ángeles
-  asciiname: Los Angeles
-  country: CL
-  country_name: Chile
-  admin1: '06'
-  region: americas
-  population: 125430
-  lat: -37.4697
-  lng: -72.3537
-  timezone: America/Santiago
-  primary_lang: es
-  aliases:
-  - los-angeles
 - slug: ciudad-de-mexico
   geonameid: '3530597'
   name: Ciudad de México
@@ -4038,21 +4023,6 @@
   lat: 31.7202
   lng: -106.4608
   timezone: America/Ciudad_Juarez
-  primary_lang: es
-  aliases: []
-- slug: ciudad-madero
-  geonameid: '3530594'
-  name: Ciudad Madero
-  name_en: Ciudad Madero
-  asciiname: Ciudad Madero
-  country: MX
-  country_name: Mexico
-  admin1: '28'
-  region: americas
-  population: 197216
-  lat: 22.2475
-  lng: -97.8367
-  timezone: America/Monterrey
   primary_lang: es
   aliases: []
 - slug: ciudad-mazatlan
@@ -4470,7 +4440,7 @@
 - slug: comitan
   geonameid: '3530367'
   name: Comitán
-  name_en: Comitán de Domínguez
+  name_en: Comitán
   asciiname: Comitan
   country: MX
   country_name: Mexico
@@ -4481,8 +4451,7 @@
   lng: -92.1367
   timezone: America/Merida
   primary_lang: es
-  aliases:
-  - comitan-de-dominguez
+  aliases: []
 - slug: comodoro-rivadavia
   geonameid: '3860443'
   name: Comodoro Rivadavia
@@ -4873,7 +4842,7 @@
   lat: 18.5768
   lng: -72.2262
   timezone: America/Port-au-Prince
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: cua
   geonameid: '3644918'
@@ -5375,7 +5344,7 @@
   lat: 18.5448
   lng: -72.3004
   timezone: America/Port-au-Prince
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: delta
   geonameid: '5937615'
@@ -5541,21 +5510,6 @@
   lat: 33.94
   lng: -118.1326
   timezone: America/Los_Angeles
-  primary_lang: en
-  aliases: []
-- slug: duke-city
-  geonameid: '5454711'
-  name: Duke City
-  name_en: Duke City
-  asciiname: Albuquerque
-  country: US
-  country_name: United States
-  admin1: NM
-  region: americas
-  population: 564559
-  lat: 35.0845
-  lng: -106.6511
-  timezone: America/Denver
   primary_lang: en
   aliases: []
 - slug: duque-de-caxias
@@ -8537,7 +8491,7 @@
   lat: 18.2357
   lng: -72.5369
   timezone: America/Port-au-Prince
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: jalapa
   geonameid: '3595237'
@@ -9126,21 +9080,6 @@
   timezone: America/Los_Angeles
   primary_lang: en
   aliases: []
-- slug: la
-  geonameid: '5368361'
-  name: L.A.
-  name_en: L.A.
-  asciiname: Los Angeles
-  country: US
-  country_name: United States
-  admin1: CA
-  region: americas
-  population: 3820914
-  lat: 34.0522
-  lng: -118.2437
-  timezone: America/Los_Angeles
-  primary_lang: en
-  aliases: []
 - slug: la-ceiba
   geonameid: '3608248'
   name: La Ceiba
@@ -9681,7 +9620,7 @@
   lat: 18.5111
   lng: -72.6334
   timezone: America/Port-au-Prince
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: leon
   geonameid: '3618030'
@@ -9727,7 +9666,7 @@
   lat: 18.192
   lng: -73.7495
   timezone: America/Port-au-Prince
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: lethbridge
   geonameid: '6053154'
@@ -9985,6 +9924,37 @@
   timezone: America/Toronto
   primary_lang: en
   aliases: []
+- slug: los-angeles
+  geonameid: '5368361'
+  name: Los Angeles
+  name_en: Los Angeles
+  asciiname: Los Angeles
+  country: US
+  country_name: United States
+  admin1: CA
+  region: americas
+  population: 3820914
+  lat: 34.0522
+  lng: -118.2437
+  timezone: America/Los_Angeles
+  primary_lang: en
+  aliases: []
+- slug: los-angeles-cl
+  geonameid: '3882428'
+  name: Los Ángeles
+  name_en: Los Ángeles
+  asciiname: Los Angeles
+  country: CL
+  country_name: Chile
+  admin1: '06'
+  region: americas
+  population: 125430
+  lat: -37.4697
+  lng: -72.3537
+  timezone: America/Santiago
+  primary_lang: es
+  aliases:
+  - los-angeles
 - slug: los-mochis
   geonameid: '3997479'
   name: Los Mochis
@@ -10210,7 +10180,7 @@
   timezone: America/Chicago
   primary_lang: en
   aliases: []
-- slug: madrid
+- slug: madrid-co
   geonameid: '3675707'
   name: Madrid
   name_en: Madrid
@@ -10224,7 +10194,8 @@
   lng: -74.2642
   timezone: America/Bogota
   primary_lang: es
-  aliases: []
+  aliases:
+  - madrid
 - slug: magangue
   geonameid: '3675692'
   name: Magangué
@@ -11685,6 +11656,21 @@
   timezone: America/Chicago
   primary_lang: en
   aliases: []
+- slug: new-york
+  geonameid: '5128581'
+  name: New York
+  name_en: New York
+  asciiname: New York City
+  country: US
+  country_name: United States
+  admin1: NY
+  region: americas
+  population: 8804190
+  lat: 40.7143
+  lng: -74.006
+  timezone: America/New_York
+  primary_lang: en
+  aliases: []
 - slug: newark
   geonameid: '5101798'
   name: Newark
@@ -12124,10 +12110,10 @@
   timezone: America/Los_Angeles
   primary_lang: en
   aliases: []
-- slug: ocumare-del-tuy
+- slug: ocumare
   geonameid: '3631412'
-  name: Ocumare del Tuy
-  name_en: Ocumare del Tuy
+  name: Ocumare
+  name_en: Ocumare
   asciiname: Ocumare del Tuy
   country: VE
   country_name: Venezuela
@@ -12139,7 +12125,7 @@
   timezone: America/Caracas
   primary_lang: es
   aliases: []
-- slug: odessa-us
+- slug: odessa
   geonameid: '5527554'
   name: Odessa
   name_en: Odessa
@@ -12153,8 +12139,7 @@
   lng: -102.3676
   timezone: America/Chicago
   primary_lang: en
-  aliases:
-  - odessa
+  aliases: []
 - slug: ojo-de-agua
   geonameid: '3827598'
   name: Ojo de Agua
@@ -13070,24 +13055,8 @@
   lat: 18.5125
   lng: -72.2853
   timezone: America/Port-au-Prince
-  primary_lang: fr
+  primary_lang: null
   aliases: []
-- slug: petit-goave
-  geonameid: '3718962'
-  name: Petit-Goâve
-  name_en: Tigwav
-  asciiname: Tigwav
-  country: HT
-  country_name: Haiti
-  admin1: '11'
-  region: americas
-  population: 117504
-  lat: 18.4312
-  lng: -72.8652
-  timezone: America/Port-au-Prince
-  primary_lang: fr
-  aliases:
-  - tigwav
 - slug: petrolina
   geonameid: '3392242'
   name: Petrolina
@@ -13552,7 +13521,7 @@
   lat: 18.5435
   lng: -72.3388
   timezone: America/Port-au-Prince
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: port-de-paix
   geonameid: '3718420'
@@ -13567,7 +13536,7 @@
   lat: 19.9398
   lng: -72.8304
   timezone: America/Port-au-Prince
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: port-saint-lucie
   geonameid: '4169171'
@@ -13719,9 +13688,9 @@
   timezone: America/Sao_Paulo
   primary_lang: en
   aliases: []
-- slug: poza-rica-de-hidalgo
+- slug: poza-rica
   geonameid: '3521168'
-  name: Poza Rica de Hidalgo
+  name: Poza Rica
   name_en: Poza Rica
   asciiname: Poza Rica de Hidalgo
   country: MX
@@ -13733,8 +13702,7 @@
   lng: -97.4595
   timezone: America/Mexico_City
   primary_lang: es
-  aliases:
-  - poza-rica
+  aliases: []
 - slug: praia-grande
   geonameid: '3452465'
   name: Praia Grande
@@ -15369,7 +15337,7 @@
 - slug: san-felipe-de-puerto-plata
   geonameid: '3493175'
   name: San Felipe de Puerto Plata
-  name_en: San Felipe de Puerto Plata
+  name_en: Puerto Plata
   asciiname: Puerto Plata
   country: DO
   country_name: Dominican Republic
@@ -15380,7 +15348,8 @@
   lng: -70.6884
   timezone: America/Santo_Domingo
   primary_lang: es
-  aliases: []
+  aliases:
+  - puerto-plata
 - slug: san-fernando-de-apure
   geonameid: '3805673'
   name: San Fernando de Apure
@@ -15395,21 +15364,6 @@
   lng: -67.4718
   timezone: America/Caracas
   primary_lang: es
-  aliases: []
-- slug: san-fernando-del-valle-de-catamarca
-  geonameid: '3837702'
-  name: San Fernando del Valle de Catamarca
-  name_en: San Fernando del Valle de Catamarca
-  asciiname: Catamarca
-  country: AR
-  country_name: Argentina
-  admin1: '02'
-  region: americas
-  population: 159139
-  lat: -28.4696
-  lng: -65.7852
-  timezone: America/Argentina/Catamarca
-  primary_lang: en
   aliases: []
 - slug: san-francisco
   geonameid: '5391959'
@@ -15887,7 +15841,7 @@
 - slug: san-pedro-garza-garcia
   geonameid: '4005937'
   name: San Pedro Garza García
-  name_en: San Pedro Garza García
+  name_en: San Pedro
   asciiname: San Pedro Garza Garcia
   country: MX
   country_name: Mexico
@@ -15898,7 +15852,8 @@
   lng: -100.4065
   timezone: America/Monterrey
   primary_lang: es
-  aliases: []
+  aliases:
+  - san-pedro
 - slug: san-pedro-sula
   geonameid: '3601782'
   name: San Pedro Sula
@@ -15959,6 +15914,22 @@
   timezone: America/Argentina/Jujuy
   primary_lang: en
   aliases: []
+- slug: san-vicente-chicoloapan
+  geonameid: '3530937'
+  name: San Vicente Chicoloapan
+  name_en: Chicoloapan
+  asciiname: Chicoloapan
+  country: MX
+  country_name: Mexico
+  admin1: '15'
+  region: americas
+  population: 172919
+  lat: 19.4169
+  lng: -98.902
+  timezone: America/Mexico_City
+  primary_lang: es
+  aliases:
+  - chicoloapan
 - slug: sancti-spiritus
   geonameid: '3540667'
   name: Sancti Spíritus
@@ -16374,7 +16345,7 @@
 - slug: santiago-de-cali
   geonameid: '3687925'
   name: Santiago de Cali
-  name_en: Santiago de Cali
+  name_en: Cali
   asciiname: Cali
   country: CO
   country_name: Colombia
@@ -16385,7 +16356,8 @@
   lng: -76.5199
   timezone: America/Bogota
   primary_lang: es
-  aliases: []
+  aliases:
+  - cali
 - slug: santiago-de-chile
   geonameid: '3871336'
   name: Santiago de Chile
@@ -17474,8 +17446,8 @@
   aliases: []
 - slug: st-louis
   geonameid: '4407066'
-  name: St. Louis
-  name_en: St. Louis
+  name: St Louis
+  name_en: St Louis
   asciiname: St. Louis
   country: US
   country_name: United States
@@ -17514,6 +17486,21 @@
   population: 128874
   lat: 41.0534
   lng: -73.5387
+  timezone: America/New_York
+  primary_lang: en
+  aliases: []
+- slug: staten-island
+  geonameid: '5139568'
+  name: Staten Island
+  name_en: Staten Island
+  asciiname: Staten Island
+  country: US
+  country_name: United States
+  admin1: NY
+  region: americas
+  population: 468730
+  lat: 40.5623
+  lng: -74.1399
   timezone: America/New_York
   primary_lang: en
   aliases: []
@@ -18237,6 +18224,21 @@
   lng: -89.2502
   timezone: America/Toronto
   primary_lang: en
+  aliases: []
+- slug: tigwav
+  geonameid: '3718962'
+  name: Tigwav
+  name_en: Tigwav
+  asciiname: Tigwav
+  country: HT
+  country_name: Haiti
+  admin1: '11'
+  region: americas
+  population: 117504
+  lat: 18.4312
+  lng: -72.8652
+  timezone: America/Port-au-Prince
+  primary_lang: null
   aliases: []
 - slug: tijuana
   geonameid: '3981609'

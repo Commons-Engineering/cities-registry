@@ -41,7 +41,7 @@
   lat: 30.3392
   lng: 48.3043
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: abha
   geonameid: '110690'
@@ -86,12 +86,12 @@
   lat: 30.4431
   lng: 47.878
   timezone: Asia/Baghdad
-  primary_lang: ku
+  primary_lang: null
   aliases: []
-- slug: abu-dhabi-island-and-internal-islands-city
+- slug: abu-dhabi
   geonameid: '292968'
-  name: Abu Dhabi Island and Internal Islands City
-  name_en: Abu Dhabi Island and Internal Islands City
+  name: Abu Dhabi
+  name_en: Abu Dhabi
   asciiname: Abu Dhabi
   country: AE
   country_name: United Arab Emirates
@@ -116,7 +116,7 @@
   lat: 33.3056
   lng: 44.1848
   timezone: Asia/Baghdad
-  primary_lang: ku
+  primary_lang: null
   aliases:
   - abu-ghraib
 - slug: abu-kabir
@@ -237,7 +237,7 @@
   lat: 30.4202
   lng: -9.5982
   timezone: Africa/Casablanca
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: agr
   geonameid: '309647'
@@ -253,6 +253,21 @@
   lng: 43.0401
   timezone: Europe/Istanbul
   primary_lang: tr
+  aliases: []
+- slug: ahvaz
+  geonameid: '144448'
+  name: Ahvaz
+  name_en: Ahvāz
+  asciiname: Ahvaz
+  country: IR
+  country_name: Iran
+  admin1: '15'
+  region: mena
+  population: 841145
+  lat: 31.319
+  lng: 48.6842
+  timezone: Asia/Tehran
+  primary_lang: null
   aliases: []
 - slug: ain-beida
   geonameid: '2508287'
@@ -282,7 +297,7 @@
   lat: 30.3416
   lng: -9.5036
   timezone: Africa/Casablanca
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: ajdabiya
   geonameid: '89113'
@@ -343,6 +358,21 @@
   lng: 31.7457
   timezone: Africa/Cairo
   primary_lang: en
+  aliases: []
+- slug: akra
+  geonameid: '445694'
+  name: '''Ākra'
+  name_en: '''Ākra'
+  asciiname: '''Akra'
+  country: IQ
+  country_name: Iraq
+  admin1: '15'
+  region: mena
+  population: 105370
+  lat: 36.7336
+  lng: 43.8804
+  timezone: Asia/Baghdad
+  primary_lang: null
   aliases: []
 - slug: aksaray
   geonameid: '324496'
@@ -417,7 +447,7 @@
   lat: 31.8356
   lng: 47.1448
   timezone: Asia/Baghdad
-  primary_lang: ku
+  primary_lang: null
   aliases:
   - amarah
 - slug: al-arish
@@ -463,7 +493,7 @@
   lat: 30.5032
   lng: 47.8151
   timezone: Asia/Baghdad
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: al-bayda
   geonameid: '89055'
@@ -480,6 +510,37 @@
   timezone: Africa/Tripoli
   primary_lang: en
   aliases: []
+- slug: al-diwaniyah
+  geonameid: '99762'
+  name: Al Diwaniyah
+  name_en: Al Diwaniyah
+  asciiname: Al Diwaniyah
+  country: IQ
+  country_name: Iraq
+  admin1: '04'
+  region: mena
+  population: 318801
+  lat: 31.9929
+  lng: 44.9255
+  timezone: Asia/Baghdad
+  primary_lang: null
+  aliases: []
+- slug: al-fallujah
+  geonameid: '99454'
+  name: Al Fallūjah
+  name_en: Fallujah
+  asciiname: Al Fallujah
+  country: IQ
+  country_name: Iraq
+  admin1: '01'
+  region: mena
+  population: 190159
+  lat: 33.3491
+  lng: 43.786
+  timezone: Asia/Baghdad
+  primary_lang: null
+  aliases:
+  - fallujah
 - slug: al-fashn
   geonameid: '361329'
   name: Al Fashn
@@ -508,7 +569,7 @@
   lat: 29.9742
   lng: 48.4731
   timezone: Asia/Baghdad
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: al-fayyum
   geonameid: '361320'
@@ -538,7 +599,7 @@
   lat: 32.5021
   lng: -6.6877
   timezone: Africa/Casablanca
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: al-hasakah
   geonameid: '173811'
@@ -570,6 +631,22 @@
   timezone: Africa/Cairo
   primary_lang: en
   aliases: []
+- slug: al-hillah
+  geonameid: '99347'
+  name: Al Hillah
+  name_en: Hillah
+  asciiname: Al Hillah
+  country: IQ
+  country_name: Iraq
+  admin1: '06'
+  region: mena
+  population: 455700
+  lat: 32.4637
+  lng: 44.4196
+  timezone: Asia/Baghdad
+  primary_lang: null
+  aliases:
+  - hillah
 - slug: al-hindiyah
   geonameid: '99344'
   name: Al Hindīyah
@@ -583,11 +660,11 @@
   lat: 32.5419
   lng: 44.2247
   timezone: Asia/Baghdad
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: al-hoceima
   geonameid: '2558545'
-  name: Al Hoceima
+  name: Al Hoceïma
   name_en: Al Hoceima
   asciiname: Al Hoceima
   country: MA
@@ -598,7 +675,7 @@
   lat: 35.2516
   lng: -3.9372
   timezone: Africa/Casablanca
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: al-hudaydah
   geonameid: '79415'
@@ -735,7 +812,7 @@
   lat: 32.5128
   lng: 45.8182
   timezone: Asia/Baghdad
-  primary_lang: ku
+  primary_lang: null
   aliases:
   - kut
 - slug: al-madinah
@@ -751,7 +828,7 @@
   lat: 30.9632
   lng: 47.27
   timezone: Asia/Baghdad
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: al-mahallah-al-kubra
   geonameid: '360829'
@@ -781,7 +858,7 @@
   lat: 33.0622
   lng: 44.3656
   timezone: Asia/Baghdad
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: al-majaz
   geonameid: '8476509'
@@ -856,7 +933,7 @@
   lat: 36.3327
   lng: 43.1056
   timezone: Asia/Baghdad
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: al-miqdadiyah
   geonameid: '99062'
@@ -871,7 +948,7 @@
   lat: 33.9786
   lng: 44.9369
   timezone: Asia/Baghdad
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: al-mubarraz
   geonameid: '109101'
@@ -916,7 +993,7 @@
   lat: 32.7787
   lng: 44.2901
   timezone: Asia/Baghdad
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: al-qahirah-al-jadidah
   geonameid: '8134081'
@@ -961,7 +1038,7 @@
   lat: 31.0155
   lng: 47.4336
   timezone: Asia/Baghdad
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: al-ubur
   geonameid: '12451089'
@@ -1096,7 +1173,7 @@
   lat: 36.4696
   lng: 52.3507
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: an-numaniyah
   geonameid: '98846'
@@ -1111,7 +1188,7 @@
   lat: 32.5562
   lng: 45.4129
   timezone: Asia/Baghdad
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: andimeshk
   geonameid: '143420'
@@ -1126,7 +1203,7 @@
   lat: 32.4615
   lng: 48.3537
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: andisheh
   geonameid: '10865375'
@@ -1141,7 +1218,7 @@
   lat: 35.7471
   lng: 51.2774
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: ankara
   geonameid: '323786'
@@ -1220,7 +1297,7 @@
   aliases: []
 - slug: ar-rayyan
   geonameid: '289888'
-  name: Ar Rayyan
+  name: Ar Rayyān
   name_en: Al Rayyan
   asciiname: Ar Rayyan
   country: QA
@@ -1231,7 +1308,7 @@
   lat: 25.2919
   lng: 51.4244
   timezone: Asia/Qatar
-  primary_lang: es
+  primary_lang: null
   aliases:
   - al-rayyan
 - slug: arak
@@ -1247,7 +1324,7 @@
   lat: 34.0949
   lng: 49.6981
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: arar
   geonameid: '108512'
@@ -1277,24 +1354,8 @@
   lat: 38.2498
   lng: 48.2933
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
-- slug: ariana
-  geonameid: '2473247'
-  name: Ariana
-  name_en: Aryanah
-  asciiname: Aryanah
-  country: TN
-  country_name: Tunisia
-  admin1: '38'
-  region: mena
-  population: 114486
-  lat: 36.8601
-  lng: 10.1934
-  timezone: Africa/Tunis
-  primary_lang: fr
-  aliases:
-  - aryanah
 - slug: arnavutkoey
   geonameid: '751868'
   name: Arnavutköy
@@ -1325,6 +1386,21 @@
   timezone: Europe/Istanbul
   primary_lang: tr
   aliases: []
+- slug: aryanah
+  geonameid: '2473247'
+  name: Aryanah
+  name_en: Aryanah
+  asciiname: Aryanah
+  country: TN
+  country_name: Tunisia
+  admin1: '38'
+  region: mena
+  population: 114486
+  lat: 36.8601
+  lng: 10.1934
+  timezone: Africa/Tunis
+  primary_lang: null
+  aliases: []
 - slug: as-salimiyah
   geonameid: '285704'
   name: As Sālimīyah
@@ -1353,7 +1429,7 @@
   lat: 31.332
   lng: 45.2944
   timezone: Asia/Baghdad
-  primary_lang: ku
+  primary_lang: null
   aliases:
   - samawah
 - slug: as-sinbillawayn
@@ -1399,7 +1475,7 @@
   lat: 35.5172
   lng: 43.2281
   timezone: Asia/Baghdad
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: ash-shatrah
   geonameid: '98622'
@@ -1414,7 +1490,7 @@
   lat: 31.4091
   lng: 46.1727
   timezone: Asia/Baghdad
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: ashdod
   geonameid: '295629'
@@ -1550,7 +1626,7 @@
   lat: 30.3921
   lng: 47.7017
   timezone: Asia/Baghdad
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: az-zulfi
   geonameid: '107781'
@@ -1580,7 +1656,7 @@
   lat: 34.7905
   lng: 48.5701
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: bab-ezzouar
   geonameid: '2505854'
@@ -1610,7 +1686,7 @@
   lat: 36.551
   lng: 52.6786
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: bagclar
   geonameid: '751324'
@@ -1626,6 +1702,36 @@
   lng: 28.8567
   timezone: Europe/Istanbul
   primary_lang: tr
+  aliases: []
+- slug: baghdad
+  geonameid: '98182'
+  name: Baghdad
+  name_en: Baghdad
+  asciiname: Baghdad
+  country: IQ
+  country_name: Iraq
+  admin1: '07'
+  region: mena
+  population: 7216000
+  lat: 33.3406
+  lng: 44.4009
+  timezone: Asia/Baghdad
+  primary_lang: null
+  aliases: []
+- slug: baharkah
+  geonameid: '98156'
+  name: Baḥarkah
+  name_en: Baḥarkah
+  asciiname: Baharkah
+  country: IQ
+  country_name: Iraq
+  admin1: '11'
+  region: mena
+  population: 130518
+  lat: 36.3156
+  lng: 44.0353
+  timezone: Asia/Baghdad
+  primary_lang: null
   aliases: []
 - slug: bahcelievler
   geonameid: '7627067'
@@ -1657,6 +1763,21 @@
   timezone: Europe/Istanbul
   primary_lang: tr
   aliases: []
+- slug: bandar-abbas
+  geonameid: '141681'
+  name: Bandar Abbas
+  name_en: Bandar Abbas
+  asciiname: Bandar Abbas
+  country: IR
+  country_name: Iran
+  admin1: '11'
+  region: mena
+  population: 352173
+  lat: 27.1865
+  lng: 56.2808
+  timezone: Asia/Tehran
+  primary_lang: null
+  aliases: []
 - slug: bandar-e-anzali
   geonameid: '141679'
   name: Bandar-e Anzalī
@@ -1670,7 +1791,7 @@
   lat: 37.4732
   lng: 49.4579
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: bandar-e-mahshahr
   geonameid: '141663'
@@ -1685,7 +1806,7 @@
   lat: 30.5566
   lng: 49.1885
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: bandrma
   geonameid: '751077'
@@ -1715,7 +1836,7 @@
   lat: 35.9975
   lng: 45.8853
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: banha
   geonameid: '359280'
@@ -1762,9 +1883,9 @@
   timezone: Africa/Cairo
   primary_lang: en
   aliases: []
-- slug: baquba
+- slug: baqubah
   geonameid: '97990'
-  name: Baqûba
+  name: Baqubah
   name_en: Baqubah
   asciiname: Baqubah
   country: IQ
@@ -1775,9 +1896,8 @@
   lat: 33.754
   lng: 44.6052
   timezone: Asia/Baghdad
-  primary_lang: ku
-  aliases:
-  - baqubah
+  primary_lang: null
+  aliases: []
 - slug: baraki
   geonameid: '2505653'
   name: Baraki
@@ -1808,6 +1928,22 @@
   timezone: Europe/Istanbul
   primary_lang: tr
   aliases: []
+- slug: basrah
+  geonameid: '99532'
+  name: Basrah
+  name_en: Basra
+  asciiname: Basrah
+  country: IQ
+  country_name: Iraq
+  admin1: '02'
+  region: mena
+  population: 1326564
+  lat: 30.5085
+  lng: 47.7804
+  timezone: Asia/Baghdad
+  primary_lang: null
+  aliases:
+  - basra
 - slug: bat-yam
   geonameid: '295548'
   name: Bat Yam
@@ -1898,7 +2034,7 @@
   lat: 34.9291
   lng: 43.4888
   timezone: Asia/Baghdad
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: bechar
   geonameid: '2505530'
@@ -1930,22 +2066,6 @@
   timezone: Asia/Jerusalem
   primary_lang: en
   aliases: []
-- slug: behirke
-  geonameid: '98156'
-  name: Beḧirke
-  name_en: Baḥarkah
-  asciiname: Baharkah
-  country: IQ
-  country_name: Iraq
-  admin1: '11'
-  region: mena
-  population: 130518
-  lat: 36.3156
-  lng: 44.0353
-  timezone: Asia/Baghdad
-  primary_lang: ku
-  aliases:
-  - baharkah
 - slug: beirut
   geonameid: '276781'
   name: Beirut
@@ -1976,22 +2096,6 @@
   timezone: Africa/Algiers
   primary_lang: null
   aliases: []
-- slug: bender-ebbas
-  geonameid: '141681'
-  name: Bender Ebbas
-  name_en: Bandar Abbas
-  asciiname: Bandar Abbas
-  country: IR
-  country_name: Iran
-  admin1: '11'
-  region: mena
-  population: 352173
-  lat: 27.1865
-  lng: 56.2808
-  timezone: Asia/Tehran
-  primary_lang: ku
-  aliases:
-  - bandar-abbas
 - slug: benghazi
   geonameid: '88319'
   name: Benghazi
@@ -2009,7 +2113,7 @@
   aliases: []
 - slug: beni-mellal
   geonameid: '2555745'
-  name: Béni Mellal
+  name: Beni Mellal
   name_en: Beni Mellal
   asciiname: Beni Mellal
   country: MA
@@ -2020,7 +2124,7 @@
   lat: 32.3372
   lng: -6.3498
   timezone: Africa/Casablanca
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: berkane
   geonameid: '2555467'
@@ -2035,7 +2139,7 @@
   lat: 34.92
   lng: -2.32
   timezone: Africa/Casablanca
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: berrechid
   geonameid: '2556272'
@@ -2050,24 +2154,8 @@
   lat: 33.2655
   lng: -7.5875
   timezone: Africa/Casablanca
-  primary_lang: fr
+  primary_lang: null
   aliases: []
-- slug: besre
-  geonameid: '99532'
-  name: Besre
-  name_en: Basra
-  asciiname: Basrah
-  country: IQ
-  country_name: Iraq
-  admin1: '02'
-  region: mena
-  population: 1326564
-  lat: 30.5085
-  lng: 47.7804
-  timezone: Asia/Baghdad
-  primary_lang: ku
-  aliases:
-  - basra
 - slug: bet-shemesh
   geonameid: '295432'
   name: Bet Shemesh
@@ -2083,22 +2171,6 @@
   timezone: Asia/Jerusalem
   primary_lang: en
   aliases: []
-- slug: bexda
-  geonameid: '98182'
-  name: Bexda
-  name_en: Baghdad
-  asciiname: Baghdad
-  country: IQ
-  country_name: Iraq
-  admin1: '07'
-  region: mena
-  population: 7216000
-  lat: 33.3406
-  lng: 44.4009
-  timezone: Asia/Baghdad
-  primary_lang: ku
-  aliases:
-  - baghdad
 - slug: beylikduezue
   geonameid: '6947640'
   name: Beylikdüzü
@@ -2173,7 +2245,7 @@
   lat: 32.8663
   lng: 59.2211
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: biskra
   geonameid: '2503826'
@@ -2190,22 +2262,6 @@
   timezone: Africa/Algiers
   primary_lang: null
   aliases: []
-- slug: biyuk
-  geonameid: '445694'
-  name: Biyuk
-  name_en: '''Ākra'
-  asciiname: '''Akra'
-  country: IQ
-  country_name: Iraq
-  admin1: '15'
-  region: mena
-  population: 105370
-  lat: 36.7336
-  lng: 43.8804
-  timezone: Asia/Baghdad
-  primary_lang: ku
-  aliases:
-  - akra
 - slug: bizerte
   geonameid: '2472706'
   name: Bizerte
@@ -2219,7 +2275,7 @@
   lat: 37.2744
   lng: 9.8739
   timezone: Africa/Tunis
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: blida
   geonameid: '2503769'
@@ -2264,7 +2320,7 @@
   lat: 37.4747
   lng: 57.329
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases:
   - bojnourd
 - slug: bolu
@@ -2325,7 +2381,7 @@
   lat: 33.8973
   lng: 48.7516
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: bou-saada
   geonameid: '2502385'
@@ -2355,7 +2411,7 @@
   lat: 33.4498
   lng: -7.6524
   timezone: Africa/Casablanca
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: bueyuekcekmece
   geonameid: '6947641'
@@ -2385,7 +2441,7 @@
   lat: 36.521
   lng: 46.2089
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: buraydah
   geonameid: '107304'
@@ -2446,7 +2502,7 @@
   lat: 28.9689
   lng: 50.8366
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases:
   - bushire
 - slug: business-bay
@@ -2522,12 +2578,12 @@
   lat: 33.5883
   lng: -7.6114
   timezone: Africa/Casablanca
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: chlef
   geonameid: '2498611'
   name: Chlef
-  name_en: ash-Shalif
+  name_en: Chlef
   asciiname: Chlef
   country: DZ
   country_name: Algeria
@@ -2538,8 +2594,7 @@
   lng: 1.3345
   timezone: Africa/Algiers
   primary_lang: null
-  aliases:
-  - ash-shalif
+  aliases: []
 - slug: cigli
   geonameid: '320257'
   name: Çiğli
@@ -2688,7 +2743,7 @@
   lat: 33.5153
   lng: -7.8168
   timezone: Africa/Casablanca
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: darnah
   geonameid: '87205'
@@ -2748,7 +2803,7 @@
   lat: 30.3734
   lng: -9.5476
   timezone: Africa/Casablanca
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: deira
   geonameid: '292261'
@@ -2808,7 +2863,7 @@
   lat: 32.4167
   lng: 48.2167
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: dhamar
   geonameid: '76184'
@@ -2838,7 +2893,7 @@
   lat: 36.8661
   lng: 42.9879
   timezone: Asia/Baghdad
-  primary_lang: ku
+  primary_lang: null
   aliases:
   - duhok
 - slug: dikirnis
@@ -2871,22 +2926,6 @@
   timezone: Africa/Cairo
   primary_lang: en
   aliases: []
-- slug: diwaniye
-  geonameid: '99762'
-  name: Dîwaniye
-  name_en: Al Diwaniyah
-  asciiname: Al Diwaniyah
-  country: IQ
-  country_name: Iraq
-  admin1: '04'
-  region: mena
-  population: 318801
-  lat: 31.9929
-  lng: 44.9255
-  timezone: Asia/Baghdad
-  primary_lang: ku
-  aliases:
-  - al-diwaniyah
 - slug: diyarbakr
   geonameid: '316541'
   name: Diyarbakır
@@ -2930,7 +2969,7 @@
   lat: 25.2855
   lng: 51.531
   timezone: Asia/Qatar
-  primary_lang: es
+  primary_lang: null
   aliases: []
 - slug: dorud
   geonameid: '135878'
@@ -2945,7 +2984,7 @@
   lat: 33.4922
   lng: 49.0616
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: douma
   geonameid: '170592'
@@ -2962,10 +3001,10 @@
   timezone: Asia/Damascus
   primary_lang: en
   aliases: []
-- slug: dubai-city
+- slug: dubai
   geonameid: '292223'
-  name: Dubai City
-  name_en: Dubai City
+  name: Dubai
+  name_en: Dubai
   asciiname: Dubai
   country: AE
   country_name: United Arab Emirates
@@ -3067,22 +3106,6 @@
   timezone: Europe/Istanbul
   primary_lang: tr
   aliases: []
-- slug: ehvaz
-  geonameid: '144448'
-  name: Ehvaz
-  name_en: Ahvāz
-  asciiname: Ahvaz
-  country: IR
-  country_name: Iran
-  admin1: '15'
-  region: mena
-  population: 841145
-  lat: 31.319
-  lng: 48.6842
-  timezone: Asia/Tehran
-  primary_lang: ku
-  aliases:
-  - ahvaz
 - slug: el-achir
   geonameid: '2498766'
   name: El Achir
@@ -3126,7 +3149,7 @@
   lat: 33.2568
   lng: -8.5088
   timezone: Africa/Casablanca
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: el-kelaa-des-srarhna
   geonameid: '2549979'
@@ -3141,7 +3164,7 @@
   lat: 32.0512
   lng: -7.4108
   timezone: Africa/Casablanca
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: el-mourouj
   geonameid: '11204413'
@@ -3156,7 +3179,7 @@
   lat: 36.7136
   lng: 10.2096
   timezone: Africa/Tunis
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: el-oued
   geonameid: '2497411'
@@ -3188,6 +3211,21 @@
   timezone: Europe/Istanbul
   primary_lang: tr
   aliases: []
+- slug: erbil
+  geonameid: '95446'
+  name: Erbil
+  name_en: Erbil
+  asciiname: Erbil
+  country: IQ
+  country_name: Iraq
+  admin1: '11'
+  region: mena
+  population: 1612700
+  lat: 36.1912
+  lng: 44.0094
+  timezone: Asia/Baghdad
+  primary_lang: null
+  aliases: []
 - slug: errachidia
   geonameid: '7280528'
   name: Errachidia
@@ -3201,7 +3239,7 @@
   lat: 31.9314
   lng: -4.4266
   timezone: Africa/Casablanca
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: erzincan
   geonameid: '315373'
@@ -3291,7 +3329,7 @@
   lat: 35.5522
   lng: 51.235
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: esna
   geonameid: '355449'
@@ -3336,27 +3374,11 @@
   lat: 35.7555
   lng: 50.9967
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
-- slug: feluce
-  geonameid: '99454'
-  name: Feluce
-  name_en: Fallujah
-  asciiname: Al Fallujah
-  country: IQ
-  country_name: Iraq
-  admin1: '01'
-  region: mena
-  population: 190159
-  lat: 33.3491
-  lng: 43.786
-  timezone: Asia/Baghdad
-  primary_lang: ku
-  aliases:
-  - fallujah
 - slug: fes
   geonameid: '2548885'
-  name: Fès
+  name: Fes
   name_en: Fes
   asciiname: Fes
   country: MA
@@ -3367,7 +3389,7 @@
   lat: 34.0331
   lng: -5.0003
   timezone: Africa/Casablanca
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: fes-al-bali
   geonameid: '2548880'
@@ -3382,7 +3404,7 @@
   lat: 34.0701
   lng: -4.9547
   timezone: Africa/Casablanca
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: fujairah
   geonameid: '292878'
@@ -3412,12 +3434,12 @@
   lat: 33.8815
   lng: 10.0982
   timezone: Africa/Tunis
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: gaza
   geonameid: '281133'
   name: Gaza
-  name_en: Gaza City
+  name_en: Gaza
   asciiname: Gaza
   country: PS
   country_name: Palestinian Territory
@@ -3428,8 +3450,7 @@
   lng: 34.4667
   timezone: Asia/Gaza
   primary_lang: null
-  aliases:
-  - gaza-city
+  aliases: []
 - slug: gaziantep
   geonameid: '314830'
   name: Gaziantep
@@ -3533,7 +3554,7 @@
   lat: 35.5183
   lng: 51.1819
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: gonbad-e-kavus
   geonameid: '132938'
@@ -3548,7 +3569,7 @@
   lat: 37.25
   lng: 55.1672
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: gorgan
   geonameid: '132892'
@@ -3563,7 +3584,7 @@
   lat: 36.8427
   lng: 54.4439
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: guelma
   geonameid: '2495662'
@@ -3593,7 +3614,7 @@
   lat: 28.987
   lng: -10.0574
   timezone: Africa/Casablanca
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: hadaiq-al-qubbah
   geonameid: '356436'
@@ -3698,7 +3719,7 @@
   lat: 34.7992
   lng: 48.5146
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: hawalli
   geonameid: '285629'
@@ -3760,38 +3781,6 @@
   timezone: Africa/Cairo
   primary_lang: en
   aliases: []
-- slug: hewler
-  geonameid: '95446'
-  name: Hewlêr
-  name_en: Erbil
-  asciiname: Erbil
-  country: IQ
-  country_name: Iraq
-  admin1: '11'
-  region: mena
-  population: 1612700
-  lat: 36.1912
-  lng: 44.0094
-  timezone: Asia/Baghdad
-  primary_lang: ku
-  aliases:
-  - erbil
-- slug: hille
-  geonameid: '99347'
-  name: Hille
-  name_en: Hillah
-  asciiname: Al Hillah
-  country: IQ
-  country_name: Iraq
-  admin1: '06'
-  region: mena
-  population: 455700
-  lat: 32.4637
-  lng: 44.4196
-  timezone: Asia/Baghdad
-  primary_lang: ku
-  aliases:
-  - hillah
 - slug: holon
   geonameid: '294751'
   name: Holon
@@ -3925,7 +3914,7 @@
   lat: 33.6374
   lng: 46.4227
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: inegoel
   geonameid: '745169'
@@ -3955,7 +3944,7 @@
   lat: 30.3554
   lng: -9.5364
   timezone: Africa/Casablanca
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: iranshahr
   geonameid: '1160939'
@@ -3970,7 +3959,7 @@
   lat: 27.2024
   lng: 60.6848
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: irbid
   geonameid: '248946'
@@ -3987,9 +3976,9 @@
   timezone: Asia/Amman
   primary_lang: en
   aliases: []
-- slug: isfehan
+- slug: isfahan
   geonameid: '418863'
-  name: Îsfehan
+  name: Isfahan
   name_en: Isfahan
   asciiname: Isfahan
   country: IR
@@ -4000,9 +3989,8 @@
   lat: 32.6525
   lng: 51.6746
   timezone: Asia/Tehran
-  primary_lang: ku
-  aliases:
-  - isfahan
+  primary_lang: null
+  aliases: []
 - slug: iskenderun
   geonameid: '311111'
   name: İskenderun
@@ -4076,7 +4064,7 @@
   lat: 31.8303
   lng: 49.8676
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: izmir
   geonameid: '311046'
@@ -4152,7 +4140,7 @@
   lat: 28.5
   lng: 53.5605
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: janzur
   geonameid: '2216349'
@@ -4257,7 +4245,7 @@
   lat: 28.6781
   lng: 57.7406
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: jizan
   geonameid: '105299'
@@ -4332,7 +4320,7 @@
   lat: 35.6781
   lng: 10.0963
   timezone: Africa/Tunis
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: kamalshahr
   geonameid: '41548'
@@ -4347,7 +4335,7 @@
   lat: 35.8619
   lng: 50.8742
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: karabaglar
   geonameid: '7701384'
@@ -4379,6 +4367,21 @@
   timezone: Europe/Istanbul
   primary_lang: tr
   aliases: []
+- slug: karaj
+  geonameid: '128747'
+  name: Karaj
+  name_en: Karaj
+  asciiname: Karaj
+  country: IR
+  country_name: Iran
+  admin1: '44'
+  region: mena
+  population: 1448075
+  lat: 35.8327
+  lng: 50.9915
+  timezone: Asia/Tehran
+  primary_lang: null
+  aliases: []
 - slug: karaman
   geonameid: '309527'
   name: Karaman
@@ -4393,6 +4396,21 @@
   lng: 33.215
   timezone: Europe/Istanbul
   primary_lang: tr
+  aliases: []
+- slug: karbala
+  geonameid: '94824'
+  name: Karbala
+  name_en: Karbala
+  asciiname: Karbala
+  country: IQ
+  country_name: Iraq
+  admin1: '12'
+  region: mena
+  population: 1218732
+  lat: 32.616
+  lng: 44.0249
+  timezone: Asia/Baghdad
+  primary_lang: null
   aliases: []
 - slug: karsyaka
   geonameid: '308988'
@@ -4453,11 +4471,11 @@
   lat: 34.6281
   lng: 45.3185
   timezone: Asia/Baghdad
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: kenitra
   geonameid: '2544571'
-  name: Kénitra
+  name: Kenitra
   name_en: Kenitra
   asciiname: Kenitra
   country: MA
@@ -4468,24 +4486,8 @@
   lat: 34.261
   lng: -6.5802
   timezone: Africa/Casablanca
-  primary_lang: fr
+  primary_lang: null
   aliases: []
-- slug: kerbela
-  geonameid: '94824'
-  name: Kerbela
-  name_en: Karbala
-  asciiname: Karbala
-  country: IQ
-  country_name: Iraq
-  admin1: '12'
-  region: mena
-  population: 1218732
-  lat: 32.616
-  lng: 44.0249
-  timezone: Asia/Baghdad
-  primary_lang: ku
-  aliases:
-  - karbala
 - slug: kerdasa
   geonameid: '353492'
   name: Kerdasa
@@ -4501,38 +4503,6 @@
   timezone: Africa/Cairo
   primary_lang: en
   aliases: []
-- slug: kerec
-  geonameid: '128747'
-  name: Kerec
-  name_en: Karaj
-  asciiname: Karaj
-  country: IR
-  country_name: Iran
-  admin1: '44'
-  region: mena
-  population: 1448075
-  lat: 35.8327
-  lng: 50.9915
-  timezone: Asia/Tehran
-  primary_lang: ku
-  aliases:
-  - karaj
-- slug: kerkuk
-  geonameid: '94787'
-  name: Kerkûk
-  name_en: Kirkuk
-  asciiname: Kirkuk
-  country: IQ
-  country_name: Iraq
-  admin1: '13'
-  region: mena
-  population: 1031000
-  lat: 35.4681
-  lng: 44.3922
-  timezone: Asia/Baghdad
-  primary_lang: ku
-  aliases:
-  - kirkuk
 - slug: kerman
   geonameid: '128234'
   name: Kerman
@@ -4546,24 +4516,23 @@
   lat: 30.2832
   lng: 57.0788
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
-- slug: kesnezan-i-ismail
-  geonameid: '446208'
-  name: Kesnezan-î Îsma‘îl
-  name_en: Khasnahzān
-  asciiname: Khasnahzan
-  country: IQ
-  country_name: Iraq
-  admin1: '11'
+- slug: kermanshah
+  geonameid: '128226'
+  name: Kermanshah
+  name_en: Kermanshah
+  asciiname: Kermanshah
+  country: IR
+  country_name: Iran
+  admin1: '13'
   region: mena
-  population: 146639
-  lat: 36.2009
-  lng: 44.1424
-  timezone: Asia/Baghdad
-  primary_lang: ku
-  aliases:
-  - khasnahzan
+  population: 621100
+  lat: 34.3142
+  lng: 47.065
+  timezone: Asia/Tehran
+  primary_lang: null
+  aliases: []
 - slug: kfar-saba
   geonameid: '294514'
   name: Kfar Saba
@@ -4609,6 +4578,36 @@
   timezone: Asia/Gaza
   primary_lang: null
   aliases: []
+- slug: khanaqin
+  geonameid: '94591'
+  name: Khānaqīn
+  name_en: Khānaqīn
+  asciiname: Khanaqin
+  country: IQ
+  country_name: Iraq
+  admin1: '10'
+  region: mena
+  population: 175000
+  lat: 34.3482
+  lng: 45.3907
+  timezone: Asia/Baghdad
+  primary_lang: null
+  aliases: []
+- slug: khasnahzan
+  geonameid: '446208'
+  name: Khasnahzān
+  name_en: Khasnahzān
+  asciiname: Khasnahzan
+  country: IQ
+  country_name: Iraq
+  admin1: '11'
+  region: mena
+  population: 146639
+  lat: 36.2009
+  lng: 44.1424
+  timezone: Asia/Baghdad
+  primary_lang: null
+  aliases: []
 - slug: khemisset
   geonameid: '2558470'
   name: Khemisset
@@ -4622,7 +4621,7 @@
   lat: 33.824
   lng: -6.0663
   timezone: Africa/Casablanca
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: khenchela
   geonameid: '2491889'
@@ -4641,7 +4640,7 @@
   aliases: []
 - slug: khenifra
   geonameid: '2544333'
-  name: Khénifra
+  name: Khenifra
   name_en: Khenifra
   asciiname: Khenifra
   country: MA
@@ -4652,7 +4651,7 @@
   lat: 32.9349
   lng: -5.6617
   timezone: Africa/Casablanca
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: khobar
   geonameid: '109323'
@@ -4682,7 +4681,7 @@
   lat: 32.6856
   lng: 51.5361
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases:
   - three-castles
 - slug: khorramabad
@@ -4698,7 +4697,7 @@
   lat: 33.4878
   lng: 48.3558
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: khorramshahr
   geonameid: '127319'
@@ -4713,7 +4712,7 @@
   lat: 30.4408
   lng: 48.1843
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: khouribga
   geonameid: '2544248'
@@ -4728,7 +4727,7 @@
   lat: 32.8811
   lng: -6.9063
   timezone: Africa/Casablanca
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: khowy
   geonameid: '126972'
@@ -4743,7 +4742,7 @@
   lat: 38.5503
   lng: 44.9521
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: khuraybat-as-suq
   geonameid: '248460'
@@ -4775,22 +4774,21 @@
   timezone: Europe/Istanbul
   primary_lang: tr
   aliases: []
-- slug: kirmasan
-  geonameid: '128226'
-  name: Kirmaşan
-  name_en: Kermanshah
-  asciiname: Kermanshah
-  country: IR
-  country_name: Iran
+- slug: kirkuk
+  geonameid: '94787'
+  name: Kirkuk
+  name_en: Kirkuk
+  asciiname: Kirkuk
+  country: IQ
+  country_name: Iraq
   admin1: '13'
   region: mena
-  population: 621100
-  lat: 34.3142
-  lng: 47.065
-  timezone: Asia/Tehran
-  primary_lang: ku
-  aliases:
-  - kermanshah
+  population: 1031000
+  lat: 35.4681
+  lng: 44.3922
+  timezone: Asia/Baghdad
+  primary_lang: null
+  aliases: []
 - slug: kom-ombo
   geonameid: '353802'
   name: Kom Ombo
@@ -4880,7 +4878,7 @@
   lat: 35.0004
   lng: -5.9038
   timezone: Africa/Casablanca
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: kuetahya
   geonameid: '305268'
@@ -4910,7 +4908,7 @@
   lat: 32.0511
   lng: 44.4402
   timezone: Asia/Baghdad
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: kzltepe
   geonameid: '307084'
@@ -4955,7 +4953,7 @@
   lat: 37.2042
   lng: 50.0092
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: larache
   geonameid: '2543549'
@@ -4970,7 +4968,7 @@
   lat: 35.1932
   lng: -6.1557
   timezone: Africa/Casablanca
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: latakia
   geonameid: '173576'
@@ -5000,7 +4998,7 @@
   lat: 25.4175
   lng: 51.5075
   timezone: Asia/Qatar
-  primary_lang: es
+  primary_lang: null
   aliases: []
 - slug: luxor
   geonameid: '360502'
@@ -5020,7 +5018,7 @@
 - slug: madinah
   geonameid: '109223'
   name: Madinah
-  name_en: Al-Madinah al-Munawwarah
+  name_en: Medina
   asciiname: Madinah
   country: SA
   country_name: Saudi Arabia
@@ -5032,7 +5030,7 @@
   timezone: Asia/Riyadh
   primary_lang: null
   aliases:
-  - al-madinah-al-munawwarah
+  - medina
 - slug: madinat-an-nasr
   geonameid: '353225'
   name: Madīnat an Naşr
@@ -5062,6 +5060,21 @@
   lng: 30.841
   timezone: Africa/Cairo
   primary_lang: en
+  aliases: []
+- slug: mahabad
+  geonameid: '125446'
+  name: Mahābād
+  name_en: Mahabad
+  asciiname: Mahabad
+  country: IR
+  country_name: Iran
+  admin1: '01'
+  region: mena
+  population: 162434
+  lat: 36.7631
+  lng: 45.7222
+  timezone: Asia/Tehran
+  primary_lang: null
   aliases: []
 - slug: makkah
   geonameid: '104515'
@@ -5107,7 +5120,7 @@
   lat: 34.3016
   lng: 48.8217
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: mallawi
   geonameid: '352951'
@@ -5197,7 +5210,7 @@
   lat: 37.3921
   lng: 46.2391
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: maragheh-ir
   geonameid: '124878'
@@ -5212,7 +5225,7 @@
   lat: 35.8292
   lng: 59.6332
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases:
   - maragheh
 - slug: marand
@@ -5228,7 +5241,7 @@
   lat: 38.4329
   lng: 45.7749
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: mardin
   geonameid: '304797'
@@ -5245,9 +5258,9 @@
   timezone: Europe/Istanbul
   primary_lang: tr
   aliases: []
-- slug: marrakech
+- slug: marrakesh
   geonameid: '2542997'
-  name: Marrakech
+  name: Marrakesh
   name_en: Marrakesh
   asciiname: Marrakesh
   country: MA
@@ -5258,9 +5271,8 @@
   lat: 31.6342
   lng: -7.9999
   timezone: Africa/Casablanca
-  primary_lang: fr
-  aliases:
-  - marrakesh
+  primary_lang: null
+  aliases: []
 - slug: marsa-matruh
   geonameid: '352733'
   name: Marsá Maţrūḩ
@@ -5289,7 +5301,7 @@
   lat: 29.8741
   lng: 52.8026
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: mascara
   geonameid: '2490098'
@@ -5306,6 +5318,21 @@
   timezone: Africa/Algiers
   primary_lang: null
   aliases: []
+- slug: mashhad
+  geonameid: '124665'
+  name: Mashhad
+  name_en: Mashhad
+  asciiname: Mashhad
+  country: IR
+  country_name: Iran
+  admin1: '42'
+  region: mena
+  population: 2307177
+  lat: 36.2981
+  lng: 59.6057
+  timezone: Asia/Tehran
+  primary_lang: null
+  aliases: []
 - slug: masjed-soleyman
   geonameid: '124620'
   name: Masjed Soleymān
@@ -5319,7 +5346,7 @@
   lat: 31.9364
   lng: 49.3039
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: medea
   geonameid: '2488835'
@@ -5336,25 +5363,9 @@
   timezone: Africa/Algiers
   primary_lang: null
   aliases: []
-- slug: mehabad
-  geonameid: '125446'
-  name: Mehabad
-  name_en: Mahabad
-  asciiname: Mahabad
-  country: IR
-  country_name: Iran
-  admin1: '01'
-  region: mena
-  population: 162434
-  lat: 36.7631
-  lng: 45.7222
-  timezone: Asia/Tehran
-  primary_lang: ku
-  aliases:
-  - mahabad
 - slug: meknes
   geonameid: '2542715'
-  name: Meknès
+  name: Meknes
   name_en: Meknes
   asciiname: Meknes
   country: MA
@@ -5365,7 +5376,7 @@
   lat: 33.8935
   lng: -5.5473
   timezone: Africa/Casablanca
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: menouf
   geonameid: '352354'
@@ -5412,22 +5423,6 @@
   timezone: Europe/Istanbul
   primary_lang: tr
   aliases: []
-- slug: meshed
-  geonameid: '124665'
-  name: Meşhed
-  name_en: Mashhad
-  asciiname: Mashhad
-  country: IR
-  country_name: Iran
-  admin1: '42'
-  region: mena
-  population: 2307177
-  lat: 36.2981
-  lng: 59.6057
-  timezone: Asia/Tehran
-  primary_lang: ku
-  aliases:
-  - mashhad
 - slug: miandoab
   geonameid: '124085'
   name: Mīāndoāb
@@ -5441,7 +5436,7 @@
   lat: 36.9667
   lng: 46.1096
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: mianeh
   geonameid: '124082'
@@ -5456,7 +5451,7 @@
   lat: 37.421
   lng: 47.715
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: minya
   geonameid: '360686'
@@ -5516,11 +5511,11 @@
   lat: 35.763
   lng: 50.9171
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: mohammedia
   geonameid: '2542051'
-  name: Mohammédia
+  name: Mohammedia
   name_en: Mohammedia
   asciiname: Mohammedia
   country: MA
@@ -5531,7 +5526,7 @@
   lat: 33.6861
   lng: -7.383
   timezone: Africa/Casablanca
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: mostaganem
   geonameid: '2487134'
@@ -5546,6 +5541,21 @@
   lat: 35.9312
   lng: 0.0892
   timezone: Africa/Algiers
+  primary_lang: null
+  aliases: []
+- slug: mosul
+  geonameid: '99072'
+  name: Mosul
+  name_en: Mosul
+  asciiname: Mosul
+  country: IQ
+  country_name: Iraq
+  admin1: '15'
+  region: mena
+  population: 1683000
+  lat: 36.335
+  lng: 43.1189
+  timezone: Asia/Baghdad
   primary_lang: null
   aliases: []
 - slug: msila
@@ -5623,22 +5633,6 @@
   timezone: Asia/Muscat
   primary_lang: en
   aliases: []
-- slug: musil
-  geonameid: '99072'
-  name: Mûsil
-  name_en: Mosul
-  asciiname: Mosul
-  country: IQ
-  country_name: Iraq
-  admin1: '15'
-  region: mena
-  population: 1683000
-  lat: 36.335
-  lng: 43.1189
-  timezone: Asia/Baghdad
-  primary_lang: ku
-  aliases:
-  - mosul
 - slug: mustafakemalpasa
   geonameid: '741385'
   name: Mustafakemalpaşa
@@ -5672,7 +5666,7 @@
 - slug: nablus
   geonameid: '282615'
   name: Nablus
-  name_en: Shechem
+  name_en: Nablus
   asciiname: Nablus
   country: PS
   country_name: Palestinian Territory
@@ -5683,8 +5677,7 @@
   lng: 35.2544
   timezone: Asia/Hebron
   primary_lang: null
-  aliases:
-  - shechem
+  aliases: []
 - slug: nador
   geonameid: '2541479'
   name: Nador
@@ -5698,7 +5691,7 @@
   lat: 35.1681
   lng: -2.9335
   timezone: Africa/Casablanca
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: nahiyat-al-iskandariyah
   geonameid: '99226'
@@ -5713,7 +5706,7 @@
   lat: 32.8873
   lng: 44.3462
   timezone: Asia/Baghdad
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: najaf
   geonameid: '98860'
@@ -5728,7 +5721,7 @@
   lat: 32.0259
   lng: 44.3462
   timezone: Asia/Baghdad
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: najafabad
   geonameid: '418606'
@@ -5743,7 +5736,7 @@
   lat: 32.6346
   lng: 51.3653
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: najran
   geonameid: '103630'
@@ -5773,7 +5766,7 @@
   lat: 35.565
   lng: 51.1633
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: nasimshahr
   geonameid: '13405749'
@@ -5788,7 +5781,7 @@
   lat: 35.5653
   lng: 51.1583
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: nasiriyah
   geonameid: '98854'
@@ -5803,7 +5796,7 @@
   lat: 31.058
   lng: 46.2573
   timezone: Asia/Baghdad
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: nazarabad
   geonameid: '122438'
@@ -5818,7 +5811,7 @@
   lat: 35.9541
   lng: 50.6061
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: nazarabad-ir
   geonameid: '406462'
@@ -5833,7 +5826,7 @@
   lat: 35.6102
   lng: 51.1611
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases:
   - nazarabad
 - slug: nazilli
@@ -5894,7 +5887,7 @@
   lat: 36.2133
   lng: 58.7957
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: niluefer
   geonameid: '10346824'
@@ -5942,6 +5935,22 @@
   timezone: Europe/Istanbul
   primary_lang: tr
   aliases: []
+- slug: orumiyeh
+  geonameid: '121801'
+  name: Orūmīyeh
+  name_en: Urmia
+  asciiname: Orumiyeh
+  country: IR
+  country_name: Iran
+  admin1: '01'
+  region: mena
+  population: 577307
+  lat: 37.5527
+  lng: 45.0761
+  timezone: Asia/Tehran
+  primary_lang: null
+  aliases:
+  - urmia
 - slug: osmaniye
   geonameid: '303195'
   name: Osmaniye
@@ -5985,7 +5994,7 @@
   lat: 32.8627
   lng: -6.5736
   timezone: Africa/Casablanca
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: oujda
   geonameid: '2540483'
@@ -6000,7 +6009,7 @@
   lat: 34.6814
   lng: -1.9086
   timezone: Africa/Casablanca
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: pakdasht
   geonameid: '9478811'
@@ -6015,7 +6024,7 @@
   lat: 35.4785
   lng: 51.6834
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: parsabad
   geonameid: '121380'
@@ -6030,7 +6039,7 @@
   lat: 39.6482
   lng: 47.9174
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: petah-tikva
   geonameid: '293918'
@@ -6075,7 +6084,7 @@
   lat: 36.4631
   lng: 52.8601
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: qalat-sukkar
   geonameid: '92511'
@@ -6090,7 +6099,7 @@
   lat: 31.8632
   lng: 46.0732
   timezone: Asia/Baghdad
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: qalyub
   geonameid: '350789'
@@ -6120,7 +6129,7 @@
   lat: 35.4287
   lng: 51.5776
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: qasr-bin-ghashir
   geonameid: '2213618'
@@ -6137,9 +6146,9 @@
   timezone: Africa/Tripoli
   primary_lang: en
   aliases: []
-- slug: qazwen
+- slug: qazvin
   geonameid: '119505'
-  name: Qazwên
+  name: Qazvin
   name_en: Qazvin
   asciiname: Qazvin
   country: IR
@@ -6150,9 +6159,8 @@
   lat: 36.2688
   lng: 50.0041
   timezone: Asia/Tehran
-  primary_lang: ku
-  aliases:
-  - qazvin
+  primary_lang: null
+  aliases: []
 - slug: qina
   geonameid: '350550'
   name: Qina
@@ -6181,7 +6189,22 @@
   lat: 35.7214
   lng: 51.109
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
+  aliases: []
+- slug: qom
+  geonameid: '119208'
+  name: Qom
+  name_en: Qom
+  asciiname: Qom
+  country: IR
+  country_name: Iran
+  admin1: '39'
+  region: mena
+  population: 900000
+  lat: 34.6401
+  lng: 50.8764
+  timezone: Asia/Tehran
+  primary_lang: null
   aliases: []
 - slug: quchan
   geonameid: '119115'
@@ -6196,24 +6219,8 @@
   lat: 37.106
   lng: 58.5095
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
-- slug: qum
-  geonameid: '119208'
-  name: Qûm
-  name_en: Qom
-  asciiname: Qom
-  country: IR
-  country_name: Iran
-  admin1: '39'
-  region: mena
-  population: 900000
-  lat: 34.6401
-  lng: 50.8764
-  timezone: Asia/Tehran
-  primary_lang: ku
-  aliases:
-  - qom
 - slug: qurayyat
   geonameid: '108648'
   name: Qurayyat
@@ -6242,7 +6249,7 @@
   lat: 34.0132
   lng: -6.8326
   timezone: Africa/Casablanca
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: rafah
   geonameid: '281102'
@@ -6272,7 +6279,22 @@
   lat: 30.4067
   lng: 55.9939
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
+  aliases: []
+- slug: ramadi
+  geonameid: '98717'
+  name: Ramadi
+  name_en: Ramadi
+  asciiname: Ramadi
+  country: IQ
+  country_name: Iraq
+  admin1: '01'
+  region: mena
+  population: 223500
+  lat: 33.4206
+  lng: 43.3078
+  timezone: Asia/Baghdad
+  primary_lang: null
   aliases: []
 - slug: ramat-gan
   geonameid: '293788'
@@ -6291,7 +6313,7 @@
   aliases: []
 - slug: ranyah
   geonameid: '92052'
-  name: ڕانيە
+  name: Rānyah
   name_en: Rānyah
   asciiname: Ranyah
   country: IQ
@@ -6302,7 +6324,7 @@
   lat: 36.2551
   lng: 44.8824
   timezone: Asia/Baghdad
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: raqqa
   geonameid: '172955'
@@ -6349,6 +6371,21 @@
   timezone: Asia/Beirut
   primary_lang: en
   aliases: []
+- slug: rasht
+  geonameid: '118743'
+  name: Rasht
+  name_en: Rasht
+  asciiname: Rasht
+  country: IR
+  country_name: Iran
+  admin1: 08
+  region: mena
+  population: 594590
+  lat: 37.2761
+  lng: 49.5886
+  timezone: Asia/Tehran
+  primary_lang: null
+  aliases: []
 - slug: rehovot
   geonameid: '293725'
   name: Rehovot
@@ -6379,38 +6416,6 @@
   timezone: Africa/Algiers
   primary_lang: null
   aliases: []
-- slug: remadi
-  geonameid: '98717'
-  name: Remadî
-  name_en: Ramadi
-  asciiname: Ramadi
-  country: IQ
-  country_name: Iraq
-  admin1: '01'
-  region: mena
-  population: 223500
-  lat: 33.4206
-  lng: 43.3078
-  timezone: Asia/Baghdad
-  primary_lang: ku
-  aliases:
-  - ramadi
-- slug: rest
-  geonameid: '118743'
-  name: Reşt
-  name_en: Rasht
-  asciiname: Rasht
-  country: IR
-  country_name: Iran
-  admin1: 08
-  region: mena
-  population: 594590
-  lat: 37.2761
-  lng: 49.5886
-  timezone: Asia/Tehran
-  primary_lang: ku
-  aliases:
-  - rasht
 - slug: riffa
   geonameid: '385038'
   name: Riffa
@@ -6590,7 +6595,7 @@
   lat: 36.2126
   lng: 57.6819
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases:
   - sabzawar
 - slug: sadr-city
@@ -6606,7 +6611,7 @@
   lat: 33.3889
   lng: 44.4583
   timezone: Asia/Baghdad
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: safi
   geonameid: '2537881'
@@ -6621,7 +6626,7 @@
   lat: 32.2994
   lng: -9.2372
   timezone: Africa/Casablanca
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: saham
   geonameid: '286647'
@@ -6696,7 +6701,7 @@
   lat: 34.0531
   lng: -6.7985
   timezone: Africa/Casablanca
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: sale-al-jadida
   geonameid: '10920963'
@@ -6711,7 +6716,7 @@
   lat: 33.9972
   lng: -6.7405
   timezone: Africa/Casablanca
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: salihli
   geonameid: '302043'
@@ -6786,7 +6791,7 @@
   lat: 34.1959
   lng: 43.8857
   timezone: Asia/Baghdad
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: samsun
   geonameid: '740264'
@@ -6816,6 +6821,21 @@
   lat: 15.3545
   lng: 44.2065
   timezone: Asia/Aden
+  primary_lang: null
+  aliases: []
+- slug: sanandaj
+  geonameid: '117574'
+  name: Sanandaj
+  name_en: Sanandaj
+  asciiname: Sanandaj
+  country: IR
+  country_name: Iran
+  admin1: '16'
+  region: mena
+  population: 349176
+  lat: 35.315
+  lng: 46.9988
+  timezone: Asia/Tehran
   primary_lang: null
   aliases: []
 - slug: sancaktepe
@@ -6849,9 +6869,24 @@
   primary_lang: tr
   aliases:
   - sanliurfa
+- slug: saqqez
+  geonameid: '117392'
+  name: Saqqez
+  name_en: Saqqez
+  asciiname: Saqqez
+  country: IR
+  country_name: Iran
+  admin1: '16'
+  region: mena
+  population: 151237
+  lat: 36.2499
+  lng: 46.2735
+  timezone: Asia/Tehran
+  primary_lang: null
+  aliases: []
 - slug: sari
   geonameid: '116996'
-  name: Sarî
+  name: Sari
   name_en: Sari
   asciiname: Sari
   country: IR
@@ -6862,7 +6897,7 @@
   lat: 36.5633
   lng: 53.0601
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: saveh
   geonameid: '116667'
@@ -6877,7 +6912,7 @@
   lat: 35.0213
   lng: 50.3566
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: seeb
   geonameid: '288967'
@@ -6907,7 +6942,7 @@
   lat: 36.7558
   lng: 10.1183
   timezone: Africa/Tunis
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: semnan
   geonameid: '116402'
@@ -6922,24 +6957,8 @@
   lat: 35.5769
   lng: 53.392
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
-- slug: seqiz
-  geonameid: '117392'
-  name: Seqiz
-  name_en: Saqqez
-  asciiname: Saqqez
-  country: IR
-  country_name: Iran
-  admin1: '16'
-  region: mena
-  population: 151237
-  lat: 36.2499
-  lng: 46.2735
-  timezone: Asia/Tehran
-  primary_lang: ku
-  aliases:
-  - saqqez
 - slug: setif
   geonameid: '2481700'
   name: Sétif
@@ -6968,7 +6987,7 @@
   lat: 33.001
   lng: -7.6166
   timezone: Africa/Casablanca
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: sfax
   geonameid: '2467454'
@@ -6983,7 +7002,7 @@
   lat: 34.7406
   lng: 10.7603
   timezone: Africa/Tunis
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: shahin-shahr
   geonameid: '417472'
@@ -6998,7 +7017,7 @@
   lat: 32.8579
   lng: 51.5529
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: shahr-e-kord
   geonameid: '115770'
@@ -7013,7 +7032,7 @@
   lat: 32.3261
   lng: 50.8572
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: shahre-jadide-andisheh
   geonameid: '32909'
@@ -7028,7 +7047,7 @@
   lat: 35.6803
   lng: 51.0193
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: shahreza
   geonameid: '418533'
@@ -7043,7 +7062,7 @@
   lat: 32.0088
   lng: 51.8641
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: shahriar
   geonameid: '143860'
@@ -7058,7 +7077,7 @@
   lat: 35.6588
   lng: 51.0577
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: shahrud
   geonameid: '135423'
@@ -7073,7 +7092,7 @@
   lat: 36.4182
   lng: 54.9763
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: sharjah-city
   geonameid: '292672'
@@ -7104,6 +7123,21 @@
   lng: 31.009
   timezone: Africa/Cairo
   primary_lang: en
+  aliases: []
+- slug: shiraz
+  geonameid: '115019'
+  name: Shiraz
+  name_en: Shiraz
+  asciiname: Shiraz
+  country: IR
+  country_name: Iran
+  admin1: '07'
+  region: mena
+  population: 1249942
+  lat: 29.6103
+  lng: 52.5311
+  timezone: Asia/Tehran
+  primary_lang: null
   aliases: []
 - slug: shubra-al-khaymah
   geonameid: '349076'
@@ -7148,7 +7182,7 @@
   lat: 34.2648
   lng: -5.926
   timezone: Africa/Casablanca
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: sidon
   geonameid: '268064'
@@ -7180,22 +7214,6 @@
   timezone: Europe/Istanbul
   primary_lang: tr
   aliases: []
-- slug: silemani
-  geonameid: '98463'
-  name: Silêmanî
-  name_en: Sulaymaniyah
-  asciiname: Sulaymaniyah
-  country: IQ
-  country_name: Iraq
-  admin1: '05'
-  region: mena
-  population: 878146
-  lat: 35.565
-  lng: 45.4329
-  timezone: Asia/Baghdad
-  primary_lang: ku
-  aliases:
-  - sulaymaniyah
 - slug: silifke
   geonameid: '300808'
   name: Silifke
@@ -7239,27 +7257,11 @@
   lat: 36.8583
   lng: 42.8501
   timezone: Asia/Baghdad
-  primary_lang: ku
+  primary_lang: null
   aliases: []
-- slug: sine
-  geonameid: '117574'
-  name: Sine
-  name_en: Sanandaj
-  asciiname: Sanandaj
-  country: IR
-  country_name: Iran
-  admin1: '16'
-  region: mena
-  population: 349176
-  lat: 35.315
-  lng: 46.9988
-  timezone: Asia/Tehran
-  primary_lang: ku
-  aliases:
-  - sanandaj
-- slug: sine-iq
+- slug: sinah
   geonameid: '90708'
-  name: Sîne
+  name: Sīnah
   name_en: Sīnah
   asciiname: Sinah
   country: IQ
@@ -7270,10 +7272,8 @@
   lat: 36.8085
   lng: 43.0393
   timezone: Asia/Baghdad
-  primary_lang: ku
-  aliases:
-  - sine
-  - sinah
+  primary_lang: null
+  aliases: []
 - slug: sinnuris
   geonameid: '347907'
   name: Sinnūris
@@ -7289,22 +7289,6 @@
   timezone: Africa/Cairo
   primary_lang: en
   aliases: []
-- slug: siraz
-  geonameid: '115019'
-  name: Şîraz
-  name_en: Shiraz
-  asciiname: Shiraz
-  country: IR
-  country_name: Iran
-  admin1: '07'
-  region: mena
-  population: 1249942
-  lat: 29.6103
-  lng: 52.5311
-  timezone: Asia/Tehran
-  primary_lang: ku
-  aliases:
-  - shiraz
 - slug: sirjan
   geonameid: '114259'
   name: Sirjan
@@ -7318,7 +7302,7 @@
   lat: 29.4514
   lng: 55.6809
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: sirte
   geonameid: '2210554'
@@ -7453,7 +7437,7 @@
   lat: 35.8254
   lng: 10.637
   timezone: Africa/Tunis
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: suez
   geonameid: '359796'
@@ -7483,7 +7467,22 @@
   lat: 36.8774
   lng: 10.2468
   timezone: Africa/Tunis
-  primary_lang: fr
+  primary_lang: null
+  aliases: []
+- slug: sulaymaniyah
+  geonameid: '98463'
+  name: Sulaymaniyah
+  name_en: Sulaymaniyah
+  asciiname: Sulaymaniyah
+  country: IQ
+  country_name: Iraq
+  admin1: '05'
+  region: mena
+  population: 878146
+  lat: 35.565
+  lng: 45.4329
+  timezone: Asia/Baghdad
+  primary_lang: null
   aliases: []
 - slug: sultanah
   geonameid: '101760'
@@ -7530,9 +7529,9 @@
   timezone: Europe/Istanbul
   primary_lang: tr
   aliases: []
-- slug: sumel
+- slug: sumayl
   geonameid: '90532'
-  name: Sumêl
+  name: Sumayl
   name_en: Sumayl
   asciiname: Sumayl
   country: IQ
@@ -7543,9 +7542,8 @@
   lat: 36.8582
   lng: 42.8482
   timezone: Asia/Baghdad
-  primary_lang: ku
-  aliases:
-  - sumayl
+  primary_lang: null
+  aliases: []
 - slug: suruc
   geonameid: '300075'
   name: Suruç
@@ -7575,6 +7573,21 @@
   lng: 35.8439
   timezone: Asia/Amman
   primary_lang: en
+  aliases: []
+- slug: tabriz
+  geonameid: '113646'
+  name: Tabriz
+  name_en: Tabriz
+  asciiname: Tabriz
+  country: IR
+  country_name: Iran
+  admin1: '33'
+  region: mena
+  population: 1424641
+  lat: 38.08
+  lng: 46.2919
+  timezone: Asia/Tehran
+  primary_lang: null
   aliases: []
 - slug: tabuk
   geonameid: '101628'
@@ -7666,9 +7679,9 @@
   timezone: Africa/Cairo
   primary_lang: en
   aliases: []
-- slug: tanger
+- slug: tangier
   geonameid: '2530335'
-  name: Tanger
+  name: Tangier
   name_en: Tangier
   asciiname: Tangier
   country: MA
@@ -7679,9 +7692,8 @@
   lat: 35.7673
   lng: -5.7998
   timezone: Africa/Casablanca
-  primary_lang: fr
-  aliases:
-  - tangier
+  primary_lang: null
+  aliases: []
 - slug: tanta
   geonameid: '347497'
   name: Tanta
@@ -7710,7 +7722,7 @@
   lat: 34.4073
   lng: -2.8973
   timezone: Africa/Casablanca
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: tarsus
   geonameid: '299817'
@@ -7755,7 +7767,7 @@
   lat: 34.21
   lng: -4.01
   timezone: Africa/Casablanca
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: tebessa
   geonameid: '2477461'
@@ -7785,7 +7797,7 @@
   lat: 35.6944
   lng: 51.4215
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: tekirdag
   geonameid: '738927'
@@ -7830,7 +7842,7 @@
   lat: 33.9287
   lng: -6.9066
   timezone: Africa/Casablanca
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: tetouan
   geonameid: '2528910'
@@ -7845,24 +7857,8 @@
   lat: 35.5784
   lng: -5.3684
   timezone: Africa/Casablanca
-  primary_lang: fr
+  primary_lang: null
   aliases: []
-- slug: tewrez
-  geonameid: '113646'
-  name: Tewrêz
-  name_en: Tabriz
-  asciiname: Tabriz
-  country: IR
-  country_name: Iran
-  admin1: '33'
-  region: mena
-  population: 1424641
-  lat: 38.08
-  lng: 46.2919
-  timezone: Asia/Tehran
-  primary_lang: ku
-  aliases:
-  - tabriz
 - slug: thuqbah
   geonameid: '107991'
   name: Thuqbah
@@ -7982,7 +7978,7 @@
   lat: 35.274
   lng: 59.2195
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: touggourt
   geonameid: '2475475'
@@ -8058,7 +8054,7 @@
   lat: 36.819
   lng: 10.1658
   timezone: Africa/Tunis
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: turgutlu
   geonameid: '298806'
@@ -8090,9 +8086,9 @@
   timezone: Europe/Istanbul
   primary_lang: tr
   aliases: []
-- slug: tuz-xurmatu
+- slug: tuz-khurmatu
   geonameid: '90026'
-  name: Tuz Xurmatu
+  name: Ţūz Khūrmātū
   name_en: Tuz Khurmatu District
   asciiname: Tuz Khurmatu
   country: IQ
@@ -8103,7 +8099,7 @@
   lat: 34.8881
   lng: 44.6326
   timezone: Asia/Baghdad
-  primary_lang: ku
+  primary_lang: null
   aliases:
   - tuz-khurmatu-district
 - slug: tyre
@@ -8149,7 +8145,7 @@
   lat: 30.0362
   lng: 47.9195
   timezone: Asia/Baghdad
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: umraniye
   geonameid: '738377'
@@ -8181,22 +8177,6 @@
   timezone: Asia/Riyadh
   primary_lang: null
   aliases: []
-- slug: urmiye
-  geonameid: '121801'
-  name: Ûrmiye
-  name_en: Urmia
-  asciiname: Orumiyeh
-  country: IR
-  country_name: Iran
-  admin1: '01'
-  region: mena
-  population: 577307
-  lat: 37.5527
-  lng: 45.0761
-  timezone: Asia/Tehran
-  primary_lang: ku
-  aliases:
-  - urmia
 - slug: usak
   geonameid: '298299'
   name: Uşak
@@ -8240,7 +8220,7 @@
   lat: 35.3242
   lng: 51.6457
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: viransehir
   geonameid: '298033'
@@ -8302,22 +8282,6 @@
   timezone: Asia/Jerusalem
   primary_lang: en
   aliases: []
-- slug: xaneqin
-  geonameid: '94591'
-  name: Xaneqîn
-  name_en: Khānaqīn
-  asciiname: Khanaqin
-  country: IQ
-  country_name: Iraq
-  admin1: '10'
-  region: mena
-  population: 175000
-  lat: 34.3482
-  lng: 45.3907
-  timezone: Asia/Baghdad
-  primary_lang: ku
-  aliases:
-  - khanaqin
 - slug: yanbu
   geonameid: '100425'
   name: Yanbu
@@ -8346,7 +8310,7 @@
   lat: 31.8972
   lng: 54.3675
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: zabol
   geonameid: '1113217'
@@ -8361,7 +8325,7 @@
   lat: 31.0306
   lng: 61.4949
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: zagazig
   geonameid: '359493'
@@ -8391,7 +8355,7 @@
   lat: 29.4963
   lng: 60.8629
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: zanjan
   geonameid: '111453'
@@ -8406,7 +8370,7 @@
   lat: 36.6764
   lng: 48.4963
   timezone: Asia/Tehran
-  primary_lang: ku
+  primary_lang: null
   aliases: []
 - slug: zarqa
   geonameid: '250090'

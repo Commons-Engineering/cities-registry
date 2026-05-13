@@ -191,7 +191,7 @@
   lat: 48.4689
   lng: 38.8167
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: alcobendas
   geonameid: '3130583'
@@ -253,9 +253,9 @@
   timezone: Europe/Madrid
   primary_lang: es
   aliases: []
-- slug: almere-stad
+- slug: almere
   geonameid: '2759879'
-  name: Almere Stad
+  name: Almere
   name_en: Almere Stad
   asciiname: Almere Stad
   country: NL
@@ -267,7 +267,8 @@
   lng: 5.2141
   timezone: Europe/Amsterdam
   primary_lang: nl
-  aliases: []
+  aliases:
+  - almere-stad
 - slug: almeria
   geonameid: '2521886'
   name: Almería
@@ -297,6 +298,21 @@
   lng: 52.3179
   timezone: Europe/Moscow
   primary_lang: null
+  aliases: []
+- slug: altona
+  geonameid: '2911296'
+  name: Altona
+  name_en: Altona
+  asciiname: Altona
+  country: DE
+  country_name: Germany
+  admin1: '04'
+  region: europe
+  population: 250192
+  lat: 53.55
+  lng: 9.9333
+  timezone: Europe/Berlin
+  primary_lang: de
   aliases: []
 - slug: amadora
   geonameid: '2271772'
@@ -512,7 +528,7 @@
 - slug: arkhangelsk
   geonameid: '581049'
   name: Arkhangel’sk
-  name_en: Arkhangel’sk
+  name_en: Arkhangelsk
   asciiname: Arkhangel'sk
   country: RU
   country_name: Russia
@@ -643,7 +659,7 @@
   lat: 49.0975
   lng: 33.4321
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: bacau
   geonameid: '685948'
@@ -763,7 +779,7 @@
   lat: 44.7788
   lng: 17.2063
   timezone: Europe/Sarajevo
-  primary_lang: hr
+  primary_lang: null
   aliases: []
 - slug: barakaldo
   geonameid: '3109453'
@@ -1006,9 +1022,9 @@
   timezone: Europe/Moscow
   primary_lang: null
   aliases: []
-- slug: belgrad
+- slug: belgrade
   geonameid: '792680'
-  name: Belgrád
+  name: Belgrade
   name_en: Belgrade
   asciiname: Belgrade
   country: RS
@@ -1019,9 +1035,8 @@
   lat: 44.804
   lng: 20.4651
   timezone: Europe/Belgrade
-  primary_lang: hu
-  aliases:
-  - belgrade
+  primary_lang: null
+  aliases: []
 - slug: bemowo
   geonameid: '776251'
   name: Bemowo
@@ -1050,7 +1065,7 @@
   lat: 46.7558
   lng: 36.7882
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: berezniki
   geonameid: '577206'
@@ -1081,6 +1096,21 @@
   lng: 9.6672
   timezone: Europe/Rome
   primary_lang: it
+  aliases: []
+- slug: bergedorf
+  geonameid: '7290243'
+  name: Bergedorf
+  name_en: Bergedorf
+  asciiname: Bergedorf
+  country: DE
+  country_name: Germany
+  admin1: '04'
+  region: europe
+  population: 119665
+  lat: 53.4846
+  lng: 10.229
+  timezone: Europe/Berlin
+  primary_lang: de
   aliases: []
 - slug: bergen
   geonameid: '3161732'
@@ -1146,7 +1176,7 @@
 - slug: bern
   geonameid: '2661552'
   name: Bern
-  name_en: Berne
+  name_en: Bern
   asciiname: Bern
   country: CH
   country_name: Switzerland
@@ -1157,8 +1187,7 @@
   lng: 7.4474
   timezone: Europe/Zurich
   primary_lang: de
-  aliases:
-  - berne
+  aliases: []
 - slug: besancon
   geonameid: '3033123'
   name: Besançon
@@ -1174,22 +1203,21 @@
   timezone: Europe/Paris
   primary_lang: fr
   aliases: []
-- slug: bezirk-altona
-  geonameid: '2911296'
-  name: Bezirk Altona
-  name_en: Altona
-  asciiname: Altona
-  country: DE
-  country_name: Germany
-  admin1: '04'
+- slug: bexley
+  geonameid: '2655775'
+  name: Bexley
+  name_en: Bexley
+  asciiname: Bexley
+  country: GB
+  country_name: United Kingdom
+  admin1: ENG
   region: europe
-  population: 250192
-  lat: 53.55
-  lng: 9.9333
-  timezone: Europe/Berlin
-  primary_lang: de
-  aliases:
-  - altona
+  population: 228000
+  lat: 51.4416
+  lng: 0.1487
+  timezone: Europe/London
+  primary_lang: en
+  aliases: []
 - slug: bezirk-hamburg-mitte
   geonameid: '2911288'
   name: Bezirk Hamburg-Mitte
@@ -1222,22 +1250,6 @@
   primary_lang: de
   aliases:
   - hamburg-nord
-- slug: biaa-cerkiew
-  geonameid: '712165'
-  name: Biała Cerkiew
-  name_en: Bila Tserkva
-  asciiname: Bila Tserkva
-  country: UA
-  country_name: Ukraine
-  admin1: '13'
-  region: europe
-  population: 207273
-  lat: 49.8004
-  lng: 30.1285
-  timezone: Europe/Kyiv
-  primary_lang: pl
-  aliases:
-  - bila-tserkva
 - slug: biaoeka
   geonameid: '776103'
   name: Białołeka
@@ -1330,6 +1342,21 @@
   primary_lang: pl
   aliases:
   - bielsko-biala
+- slug: bila-tserkva
+  geonameid: '712165'
+  name: Bila Tserkva
+  name_en: Bila Tserkva
+  asciiname: Bila Tserkva
+  country: UA
+  country_name: Ukraine
+  admin1: '13'
+  region: europe
+  population: 207273
+  lat: 49.8004
+  lng: 30.1285
+  timezone: Europe/Kyiv
+  primary_lang: null
+  aliases: []
 - slug: bilbao
   geonameid: '3128026'
   name: Bilbao
@@ -1509,7 +1536,7 @@
   lat: 50.2769
   lng: 28.6096
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: bologna
   geonameid: '3181928'
@@ -1931,7 +1958,7 @@
   lat: 50.5181
   lng: 30.8067
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: brugge
   geonameid: '2800931'
@@ -1952,7 +1979,7 @@
 - slug: brussel
   geonameid: '2800866'
   name: Brussel
-  name_en: City of Brussels
+  name_en: Brussels
   asciiname: Brussels
   country: BE
   country_name: Belgium
@@ -1964,7 +1991,7 @@
   timezone: Europe/Brussels
   primary_lang: nl
   aliases:
-  - city-of-brussels
+  - brussels
 - slug: bryansk
   geonameid: '571476'
   name: Bryansk
@@ -2073,9 +2100,9 @@
   primary_lang: hu
   aliases:
   - zuglo
-- slug: burgaz
+- slug: burgas
   geonameid: '732770'
-  name: Burgaz
+  name: Burgas
   name_en: Burgas
   asciiname: Burgas
   country: BG
@@ -2086,9 +2113,8 @@
   lat: 42.5065
   lng: 27.4689
   timezone: Europe/Sofia
-  primary_lang: tr
-  aliases:
-  - burgas
+  primary_lang: null
+  aliases: []
 - slug: burgos
   geonameid: '3127461'
   name: Burgos
@@ -2192,7 +2218,7 @@
   lat: 43.8914
   lng: 20.3497
   timezone: Europe/Belgrade
-  primary_lang: hu
+  primary_lang: null
   aliases: []
 - slug: cadiz-es
   geonameid: '2520600'
@@ -2391,22 +2417,6 @@
   timezone: Europe/Madrid
   primary_lang: es
   aliases: []
-- slug: charkow
-  geonameid: '706483'
-  name: Charków
-  name_en: Kharkiv
-  asciiname: Kharkiv
-  country: UA
-  country_name: Ukraine
-  admin1: '07'
-  region: europe
-  population: 1421125
-  lat: 49.9818
-  lng: 36.2548
-  timezone: Europe/Kyiv
-  primary_lang: pl
-  aliases:
-  - kharkiv
 - slug: charleroi
   geonameid: '2800481'
   name: Charleroi
@@ -2540,7 +2550,7 @@
   lat: 46.4325
   lng: 30.7115
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: cherepovets
   geonameid: '569223'
@@ -2557,6 +2567,21 @@
   timezone: Europe/Moscow
   primary_lang: null
   aliases: []
+- slug: cherkasy
+  geonameid: '710791'
+  name: Cherkasy
+  name_en: Cherkasy
+  asciiname: Cherkasy
+  country: UA
+  country_name: Ukraine
+  admin1: '01'
+  region: europe
+  population: 269836
+  lat: 49.4445
+  lng: 32.0574
+  timezone: Europe/Kyiv
+  primary_lang: null
+  aliases: []
 - slug: cherkessk
   geonameid: '569154'
   name: Cherkessk
@@ -2570,6 +2595,36 @@
   lat: 44.2238
   lng: 42.0462
   timezone: Europe/Moscow
+  primary_lang: null
+  aliases: []
+- slug: chernihiv
+  geonameid: '710735'
+  name: Chernihiv
+  name_en: Chernihiv
+  asciiname: Chernihiv
+  country: UA
+  country_name: Ukraine
+  admin1: '02'
+  region: europe
+  population: 282747
+  lat: 51.5054
+  lng: 31.2866
+  timezone: Europe/Kyiv
+  primary_lang: null
+  aliases: []
+- slug: chernivtsi
+  geonameid: '710719'
+  name: Chernivtsi
+  name_en: Chernivtsi
+  asciiname: Chernivtsi
+  country: UA
+  country_name: Ukraine
+  admin1: '03'
+  region: europe
+  population: 264298
+  lat: 48.2904
+  lng: 25.9324
+  timezone: Europe/Kyiv
   primary_lang: null
   aliases: []
 - slug: chertanovo-yuzhnoye
@@ -2632,22 +2687,6 @@
   timezone: Asia/Chita
   primary_lang: null
   aliases: []
-- slug: chmielnicki
-  geonameid: '706369'
-  name: Chmielnicki
-  name_en: Khmelnytskyi
-  asciiname: Khmelnytskyi
-  country: UA
-  country_name: Ukraine
-  admin1: 09
-  region: europe
-  population: 274452
-  lat: 49.4183
-  lng: 26.9794
-  timezone: Europe/Kyiv
-  primary_lang: pl
-  aliases:
-  - khmelnytskyi
 - slug: chorzow
   geonameid: '3101619'
   name: Chorzów
@@ -2676,7 +2715,7 @@
   lat: 47.9567
   lng: 37.9419
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: circoiscrizione-ii
   geonameid: '13607966'
@@ -2765,21 +2804,6 @@
   population: 247614
   lat: 51.4975
   lng: -0.1357
-  timezone: Europe/London
-  primary_lang: en
-  aliases: []
-- slug: city-of-worcester
-  geonameid: '2633563'
-  name: City of Worcester
-  name_en: City of Worcester
-  asciiname: Worcester
-  country: GB
-  country_name: United Kingdom
-  admin1: ENG
-  region: europe
-  population: 101659
-  lat: 52.1893
-  lng: -2.22
   timezone: Europe/London
   primary_lang: en
   aliases: []
@@ -2979,54 +3003,6 @@
   timezone: Europe/London
   primary_lang: en
   aliases: []
-- slug: czerkasy
-  geonameid: '710791'
-  name: Czerkasy
-  name_en: Cherkasy
-  asciiname: Cherkasy
-  country: UA
-  country_name: Ukraine
-  admin1: '01'
-  region: europe
-  population: 269836
-  lat: 49.4445
-  lng: 32.0574
-  timezone: Europe/Kyiv
-  primary_lang: pl
-  aliases:
-  - cherkasy
-- slug: czernihow
-  geonameid: '710735'
-  name: Czernihów
-  name_en: Chernihiv
-  asciiname: Chernihiv
-  country: UA
-  country_name: Ukraine
-  admin1: '02'
-  region: europe
-  population: 282747
-  lat: 51.5054
-  lng: 31.2866
-  timezone: Europe/Kyiv
-  primary_lang: pl
-  aliases:
-  - chernihiv
-- slug: czerniowce
-  geonameid: '710719'
-  name: Czerniowce
-  name_en: Chernivtsi
-  asciiname: Chernivtsi
-  country: UA
-  country_name: Ukraine
-  admin1: '03'
-  region: europe
-  population: 264298
-  lat: 48.2904
-  lng: 25.9324
-  timezone: Europe/Kyiv
-  primary_lang: pl
-  aliases:
-  - chernivtsi
 - slug: czestochowa
   geonameid: '3100946'
   name: Częstochowa
@@ -3100,7 +3076,7 @@
   lat: 50.416
   lng: 30.6953
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: debrecen
   geonameid: '721472'
@@ -3192,7 +3168,7 @@
   lat: 50.5221
   lng: 30.6823
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: desnyanskyi
   geonameid: '13608465'
@@ -3207,7 +3183,7 @@
   lat: 51.5063
   lng: 31.3168
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: dijon
   geonameid: '3021372'
@@ -3351,9 +3327,9 @@
   primary_lang: es
   aliases:
   - sant-andreu
-- slug: dniepr
+- slug: dnipro
   geonameid: '709930'
-  name: Dniepr
+  name: Dnipro
   name_en: Dnipro
   asciiname: Dnipro
   country: UA
@@ -3364,9 +3340,8 @@
   lat: 48.4666
   lng: 35.0407
   timezone: Europe/Kyiv
-  primary_lang: pl
-  aliases:
-  - dnipro
+  primary_lang: null
+  aliases: []
 - slug: dniprovskyi
   geonameid: '13546518'
   name: Dniprovskyi
@@ -3380,7 +3355,7 @@
   lat: 50.4537
   lng: 30.6015
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: donaustadt
   geonameid: '11903636'
@@ -3412,9 +3387,9 @@
   timezone: Europe/London
   primary_lang: en
   aliases: []
-- slug: donieck
+- slug: donetsk
   geonameid: '709717'
-  name: Donieck
+  name: Donetsk
   name_en: Donetsk
   asciiname: Donetsk
   country: UA
@@ -3425,9 +3400,8 @@
   lat: 48.023
   lng: 37.8022
   timezone: Europe/Kyiv
-  primary_lang: pl
-  aliases:
-  - donetsk
+  primary_lang: null
+  aliases: []
 - slug: dordrecht
   geonameid: '2756669'
   name: Dordrecht
@@ -3654,6 +3628,21 @@
   timezone: Europe/London
   primary_lang: en
   aliases: []
+- slug: eimsbuettel
+  geonameid: '2911293'
+  name: Eimsbüttel
+  name_en: Eimsbüttel
+  asciiname: Eimsbuettel
+  country: DE
+  country_name: Germany
+  admin1: '04'
+  region: europe
+  population: 269118
+  lat: 53.5742
+  lng: 9.9568
+  timezone: Europe/Berlin
+  primary_lang: de
+  aliases: []
 - slug: eindhoven
   geonameid: '2756253'
   name: Eindhoven
@@ -3718,7 +3707,7 @@
 - slug: elektrostal
   geonameid: '563523'
   name: Elektrostal’
-  name_en: Elektrostal'
+  name_en: Elektrostal
   asciiname: Elektrostal'
   country: RU
   country_name: Russia
@@ -3745,10 +3734,10 @@
   timezone: Europe/Moscow
   primary_lang: null
   aliases: []
-- slug: enfield-town
+- slug: enfield
   geonameid: '2649997'
-  name: Enfield Town
-  name_en: Enfield Town
+  name: Enfield
+  name_en: Enfield
   asciiname: Enfield Town
   country: GB
   country_name: United Kingdom
@@ -3820,22 +3809,6 @@
   timezone: Europe/Berlin
   primary_lang: de
   aliases: []
-- slug: eski-zagra
-  geonameid: '726848'
-  name: Eski Zağra
-  name_en: Stara Zagora
-  asciiname: Stara Zagora
-  country: BG
-  country_name: Bulgaria
-  admin1: '59'
-  region: europe
-  population: 121582
-  lat: 42.432
-  lng: 25.6426
-  timezone: Europe/Sofia
-  primary_lang: tr
-  aliases:
-  - stara-zagora
 - slug: espoo
   geonameid: '660158'
   name: Espoo
@@ -3866,22 +3839,6 @@
   timezone: Europe/Berlin
   primary_lang: de
   aliases: []
-- slug: eupatoria
-  geonameid: '688105'
-  name: Eupatoria
-  name_en: Yevpatoriya
-  asciiname: Yevpatoriya
-  country: UA
-  country_name: Ukraine
-  admin1: '11'
-  region: europe
-  population: 107040
-  lat: 45.2009
-  lng: 33.3665
-  timezone: Europe/Simferopol
-  primary_lang: pl
-  aliases:
-  - yevpatoriya
 - slug: exeter
   geonameid: '2649808'
   name: Exeter
@@ -3927,22 +3884,6 @@
   timezone: Europe/Rome
   primary_lang: it
   aliases: []
-- slug: filibe
-  geonameid: '728193'
-  name: Filibe
-  name_en: Plovdiv
-  asciiname: Plovdiv
-  country: BG
-  country_name: Bulgaria
-  admin1: '51'
-  region: europe
-  population: 329489
-  lat: 42.1539
-  lng: 24.75
-  timezone: Europe/Sofia
-  primary_lang: tr
-  aliases:
-  - plovdiv
 - slug: firenze
   geonameid: '3176959'
   name: Firenze
@@ -4017,7 +3958,7 @@
   lat: 48.4986
   lng: 32.2537
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: frankfurt-am-main
   geonameid: '2925533'
@@ -4386,7 +4327,7 @@
 - slug: goeteborg
   geonameid: '2711537'
   name: Göteborg
-  name_en: Goteborg
+  name_en: Gothenburg
   asciiname: Gothenburg
   country: SE
   country_name: Sweden
@@ -4398,7 +4339,7 @@
   timezone: Europe/Stockholm
   primary_lang: sv
   aliases:
-  - goteborg
+  - gothenburg
 - slug: goettingen
   geonameid: '2918632'
   name: Göttingen
@@ -4429,22 +4370,6 @@
   timezone: Europe/Moscow
   primary_lang: null
   aliases: []
-- slug: gorowka
-  geonameid: '707753'
-  name: Gorłówka
-  name_en: Horlivka
-  asciiname: Horlivka
-  country: UA
-  country_name: Ukraine
-  admin1: '05'
-  region: europe
-  population: 239828
-  lat: 48.2999
-  lng: 38.0171
-  timezone: Europe/Kyiv
-  primary_lang: pl
-  aliases:
-  - horlivka
 - slug: gorzow-wielkopolski
   geonameid: '3098722'
   name: Gorzów Wielkopolski
@@ -4626,38 +4551,6 @@
   timezone: Europe/Berlin
   primary_lang: de
   aliases: []
-- slug: hamburg-bergedorf
-  geonameid: '7290243'
-  name: Hamburg-Bergedorf
-  name_en: Bergedorf
-  asciiname: Bergedorf
-  country: DE
-  country_name: Germany
-  admin1: '04'
-  region: europe
-  population: 119665
-  lat: 53.4846
-  lng: 10.229
-  timezone: Europe/Berlin
-  primary_lang: de
-  aliases:
-  - bergedorf
-- slug: hamburg-eimsbuettel
-  geonameid: '2911293'
-  name: Hamburg-Eimsbüttel
-  name_en: Eimsbüttel
-  asciiname: Eimsbuettel
-  country: DE
-  country_name: Germany
-  admin1: '04'
-  region: europe
-  population: 269118
-  lat: 53.5742
-  lng: 9.9568
-  timezone: Europe/Berlin
-  primary_lang: de
-  aliases:
-  - eimsbuettel
 - slug: hamburg-harburg
   geonameid: '2910685'
   name: Hamburg-Harburg
@@ -4869,7 +4762,7 @@
   lat: 48.0211
   lng: 37.9691
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: holosiyiv
   geonameid: '13535744'
@@ -4884,7 +4777,7 @@
   lat: 50.3443
   lng: 30.5518
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: homyel
   geonameid: '627907'
@@ -4915,6 +4808,21 @@
   lng: 4.6889
   timezone: Europe/Amsterdam
   primary_lang: nl
+  aliases: []
+- slug: horlivka
+  geonameid: '707753'
+  name: Horlivka
+  name_en: Horlivka
+  asciiname: Horlivka
+  country: UA
+  country_name: Ukraine
+  admin1: '05'
+  region: europe
+  population: 239828
+  lat: 48.2999
+  lng: 38.0171
+  timezone: Europe/Kyiv
+  primary_lang: null
   aliases: []
 - slug: hortaleza
   geonameid: '3120635'
@@ -4991,6 +4899,21 @@
   lng: -6.94
   timezone: Europe/Madrid
   primary_lang: es
+  aliases: []
+- slug: hull
+  geonameid: '2645425'
+  name: Hull
+  name_en: Hull
+  asciiname: Kingston upon Hull
+  country: GB
+  country_name: United Kingdom
+  admin1: ENG
+  region: europe
+  population: 314018
+  lat: 53.7446
+  lng: -0.3352
+  timezone: Europe/London
+  primary_lang: en
   aliases: []
 - slug: iasi
   geonameid: '675810'
@@ -5113,6 +5036,21 @@
   primary_lang: fi
   aliases:
   - east-helsinki
+- slug: ivano-frankivsk
+  geonameid: '707471'
+  name: Ivano-Frankivsk
+  name_en: Ivano-Frankivsk
+  asciiname: Ivano-Frankivsk
+  country: UA
+  country_name: Ukraine
+  admin1: '06'
+  region: europe
+  population: 238196
+  lat: 48.9231
+  lng: 24.7125
+  timezone: Europe/Kyiv
+  primary_lang: null
+  aliases: []
 - slug: ivanovo
   geonameid: '555312'
   name: Ivanovo
@@ -5143,22 +5081,6 @@
   timezone: Europe/Moscow
   primary_lang: null
   aliases: []
-- slug: iwano-frankiwsk
-  geonameid: '707471'
-  name: Iwano-Frankiwsk
-  name_en: Ivano-Frankivsk
-  asciiname: Ivano-Frankivsk
-  country: UA
-  country_name: Ukraine
-  admin1: '06'
-  region: europe
-  population: 238196
-  lat: 48.9231
-  lng: 24.7125
-  timezone: Europe/Kyiv
-  primary_lang: pl
-  aliases:
-  - ivano-frankivsk
 - slug: izhevsk
   geonameid: '554840'
   name: Izhevsk
@@ -5337,7 +5259,7 @@
   lat: 47.1105
   lng: 37.5438
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: kaluga
   geonameid: '553915'
@@ -5367,7 +5289,7 @@
   lat: 48.0074
   lng: 37.8538
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: kamensk-uralskiy
   geonameid: '1504826'
@@ -5385,9 +5307,9 @@
   primary_lang: null
   aliases:
   - kamensk-uralsky
-- slug: kamienskie
+- slug: kamyanske
   geonameid: '709932'
-  name: Kamieńskie
+  name: Kamyanske
   name_en: Kamyanske
   asciiname: Kamyanske
   country: UA
@@ -5398,9 +5320,8 @@
   lat: 48.5172
   lng: 34.6062
   timezone: Europe/Kyiv
-  primary_lang: pl
-  aliases:
-  - kamyanske
+  primary_lang: null
+  aliases: []
 - slug: kamyshin
   geonameid: '553287'
   name: Kamyshin
@@ -5536,9 +5457,9 @@
   timezone: Asia/Novokuznetsk
   primary_lang: null
   aliases: []
-- slug: kercz
+- slug: kerch
   geonameid: '706524'
-  name: Kercz
+  name: Kerch
   name_en: Kerch
   asciiname: Kerch
   country: UA
@@ -5549,9 +5470,8 @@
   lat: 45.3567
   lng: 36.4754
   timezone: Europe/Simferopol
-  primary_lang: pl
-  aliases:
-  - kerch
+  primary_lang: null
+  aliases: []
 - slug: khabarovsk
   geonameid: '2022890'
   name: Khabarovsk
@@ -5597,6 +5517,21 @@
   timezone: Asia/Yekaterinburg
   primary_lang: null
   aliases: []
+- slug: kharkiv
+  geonameid: '706483'
+  name: Kharkiv
+  name_en: Kharkiv
+  asciiname: Kharkiv
+  country: UA
+  country_name: Ukraine
+  admin1: '07'
+  region: europe
+  population: 1421125
+  lat: 49.9818
+  lng: 36.2548
+  timezone: Europe/Kyiv
+  primary_lang: null
+  aliases: []
 - slug: khasavyurt
   geonameid: '550478'
   name: Khasavyurt
@@ -5625,6 +5560,21 @@
   lat: 55.9001
   lng: 37.4285
   timezone: Europe/Moscow
+  primary_lang: null
+  aliases: []
+- slug: khmelnytskyi
+  geonameid: '706369'
+  name: Khmelnytskyi
+  name_en: Khmelnytskyi
+  asciiname: Khmelnytskyi
+  country: UA
+  country_name: Ukraine
+  admin1: 09
+  region: europe
+  population: 274452
+  lat: 49.4183
+  lng: 26.9794
+  timezone: Europe/Kyiv
   primary_lang: null
   aliases: []
 - slug: khoroshevo-mnevniki
@@ -5672,22 +5622,6 @@
   timezone: Europe/Warsaw
   primary_lang: pl
   aliases: []
-- slug: kijow
-  geonameid: '703448'
-  name: Kijów
-  name_en: Kyiv
-  asciiname: Kyiv
-  country: UA
-  country_name: Ukraine
-  admin1: '12'
-  region: europe
-  population: 2952301
-  lat: 50.4547
-  lng: 30.5238
-  timezone: Europe/Kyiv
-  primary_lang: pl
-  aliases:
-  - kyiv
 - slug: kindrativskyi
   geonameid: '13607720'
   name: Kindrativskyi
@@ -5701,22 +5635,7 @@
   lat: 48.3028
   lng: 38.0547
   timezone: Europe/Kyiv
-  primary_lang: pl
-  aliases: []
-- slug: kingston-upon-hull
-  geonameid: '2645425'
-  name: Kingston upon Hull
-  name_en: Kingston upon Hull
-  asciiname: Kingston upon Hull
-  country: GB
-  country_name: United Kingdom
-  admin1: ENG
-  region: europe
-  population: 314018
-  lat: 53.7446
-  lng: -0.3352
-  timezone: Europe/London
-  primary_lang: en
+  primary_lang: null
   aliases: []
 - slug: kirov
   geonameid: '548408'
@@ -5916,7 +5835,7 @@
   lat: 50.2449
   lng: 28.7001
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: kosice
   geonameid: '724443'
@@ -5976,7 +5895,7 @@
   lat: 50.9251
   lng: 34.7948
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: kovrov
   geonameid: '543460'
@@ -6006,7 +5925,7 @@
   lat: 44.0167
   lng: 20.9167
   timezone: Europe/Belgrade
-  primary_lang: hu
+  primary_lang: null
   aliases: []
 - slug: krakow
   geonameid: '3094802'
@@ -6036,7 +5955,7 @@
   lat: 48.7311
   lng: 37.5678
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: krasnodar
   geonameid: '542420'
@@ -6098,6 +6017,21 @@
   timezone: Europe/Berlin
   primary_lang: de
   aliases: []
+- slug: kremenchuk
+  geonameid: '704147'
+  name: Kremenchuk
+  name_en: Kremenchuk
+  asciiname: Kremenchuk
+  country: UA
+  country_name: Ukraine
+  admin1: '18'
+  region: europe
+  population: 217710
+  lat: 49.0625
+  lng: 33.4048
+  timezone: Europe/Kyiv
+  primary_lang: null
+  aliases: []
 - slug: kreuzberg
   geonameid: '2884161'
   name: Kreuzberg
@@ -6128,9 +6062,9 @@
   timezone: Europe/Oslo
   primary_lang: 'no'
   aliases: []
-- slug: kropywnycki
+- slug: kropyvnytskyi
   geonameid: '705812'
-  name: Kropywnycki
+  name: Kropyvnytskyi
   name_en: Kropyvnytskyi
   asciiname: Kropyvnytskyi
   country: UA
@@ -6141,28 +6075,11 @@
   lat: 48.5083
   lng: 32.2662
   timezone: Europe/Kyiv
-  primary_lang: pl
-  aliases:
-  - kropyvnytskyi
-- slug: krzemienczuk
-  geonameid: '704147'
-  name: Krzemieńczuk
-  name_en: Kremenchuk
-  asciiname: Kremenchuk
-  country: UA
-  country_name: Ukraine
-  admin1: '18'
-  region: europe
-  population: 217710
-  lat: 49.0625
-  lng: 33.4048
-  timezone: Europe/Kyiv
-  primary_lang: pl
-  aliases:
-  - kremenchuk
-- slug: krzywy-rog
+  primary_lang: null
+  aliases: []
+- slug: kryvyy-rih
   geonameid: '703845'
-  name: Krzywy Róg
+  name: Kryvyy Rih
   name_en: Kryvyi Rih
   asciiname: Kryvyy Rih
   country: UA
@@ -6173,7 +6090,7 @@
   lat: 47.9057
   lng: 33.394
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases:
   - kryvyi-rih
 - slug: kuntsevo
@@ -6252,6 +6169,21 @@
   timezone: Europe/Moscow
   primary_lang: null
   aliases: []
+- slug: kyiv
+  geonameid: '703448'
+  name: Kyiv
+  name_en: Kyiv
+  asciiname: Kyiv
+  country: UA
+  country_name: Ukraine
+  admin1: '12'
+  region: europe
+  population: 2952301
+  lat: 50.4547
+  lng: 30.5238
+  timezone: Europe/Kyiv
+  primary_lang: null
+  aliases: []
 - slug: kyivskyi
   geonameid: '13561145'
   name: Kyivskyi
@@ -6265,7 +6197,7 @@
   lat: 48.0465
   lng: 37.7757
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: kyivskyi-ua
   geonameid: '13561778'
@@ -6280,7 +6212,7 @@
   lat: 49.609
   lng: 34.5293
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases:
   - kyivskyi
 - slug: kyzyl
@@ -6780,7 +6712,7 @@
   lat: 47.1093
   lng: 37.6431
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: livorno
   geonameid: '3174659'
@@ -6857,37 +6789,6 @@
   timezone: Europe/London
   primary_lang: en
   aliases: []
-- slug: london-borough-of-bexley
-  geonameid: '2655775'
-  name: London Borough of Bexley
-  name_en: London Borough of Bexley
-  asciiname: Bexley
-  country: GB
-  country_name: United Kingdom
-  admin1: ENG
-  region: europe
-  population: 228000
-  lat: 51.4416
-  lng: 0.1487
-  timezone: Europe/London
-  primary_lang: en
-  aliases: []
-- slug: los-madriles
-  geonameid: '3117735'
-  name: Los Madriles
-  name_en: Madrid
-  asciiname: Madrid
-  country: ES
-  country_name: Spain
-  admin1: '29'
-  region: europe
-  population: 3255944
-  lat: 40.4165
-  lng: -3.7026
-  timezone: Europe/Madrid
-  primary_lang: es
-  aliases:
-  - madrid
 - slug: lublin
   geonameid: '765876'
   name: Lublin
@@ -6933,6 +6834,21 @@
   timezone: Europe/Berlin
   primary_lang: de
   aliases: []
+- slug: luhansk
+  geonameid: '702658'
+  name: Luhansk
+  name_en: Luhansk
+  asciiname: Luhansk
+  country: UA
+  country_name: Ukraine
+  admin1: '14'
+  region: europe
+  population: 397677
+  lat: 48.5681
+  lng: 39.3055
+  timezone: Europe/Kyiv
+  primary_lang: null
+  aliases: []
 - slug: luik
   geonameid: '2792413'
   name: Luik
@@ -6964,9 +6880,24 @@
   timezone: Europe/London
   primary_lang: en
   aliases: []
-- slug: lwow
+- slug: lutsk
+  geonameid: '702569'
+  name: Lutsk
+  name_en: Lutsk
+  asciiname: Lutsk
+  country: UA
+  country_name: Ukraine
+  admin1: '24'
+  region: europe
+  population: 215986
+  lat: 50.7578
+  lng: 25.3502
+  timezone: Europe/Kyiv
+  primary_lang: null
+  aliases: []
+- slug: lviv
   geonameid: '702550'
-  name: Lwów
+  name: Lviv
   name_en: Lviv
   asciiname: Lviv
   country: UA
@@ -6977,9 +6908,8 @@
   lat: 49.8383
   lng: 24.0232
   timezone: Europe/Kyiv
-  primary_lang: pl
-  aliases:
-  - lviv
+  primary_lang: null
+  aliases: []
 - slug: lyon
   geonameid: '2996944'
   name: Lyon
@@ -7055,6 +6985,21 @@
   lng: 5.6889
   timezone: Europe/Amsterdam
   primary_lang: nl
+  aliases: []
+- slug: madrid
+  geonameid: '3117735'
+  name: Madrid
+  name_en: Madrid
+  asciiname: Madrid
+  country: ES
+  country_name: Spain
+  admin1: '29'
+  region: europe
+  population: 3255944
+  lat: 40.4165
+  lng: -3.7026
+  timezone: Europe/Madrid
+  primary_lang: es
   aliases: []
 - slug: madrid-centro
   geonameid: '6544494'
@@ -7163,9 +7108,9 @@
   timezone: Europe/Moscow
   primary_lang: null
   aliases: []
-- slug: makiejewka
+- slug: makiyivka
   geonameid: '702320'
-  name: Makiejewka
+  name: Makiyivka
   name_en: Makiyivka
   asciiname: Makiyivka
   country: UA
@@ -7176,9 +7121,8 @@
   lat: 48.0478
   lng: 37.9258
   timezone: Europe/Kyiv
-  primary_lang: pl
-  aliases:
-  - makiyivka
+  primary_lang: null
+  aliases: []
 - slug: malaga
   geonameid: '2514256'
   name: Málaga
@@ -7297,7 +7241,7 @@
   lat: 47.0951
   lng: 37.5413
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: marne-la-vallee
   geonameid: '12278193'
@@ -7402,7 +7346,7 @@
   lat: 46.8473
   lng: 35.382
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: mendip
   geonameid: '6947756'
@@ -7509,22 +7453,6 @@
   timezone: Europe/London
   primary_lang: en
   aliases: []
-- slug: mikoajow
-  geonameid: '700569'
-  name: Mikołajów
-  name_en: Mykolayiv
-  asciiname: Mykolayiv
-  country: UA
-  country_name: Ukraine
-  admin1: '16'
-  region: europe
-  population: 470011
-  lat: 46.9763
-  lng: 31.993
-  timezone: Europe/Kyiv
-  primary_lang: pl
-  aliases:
-  - mykolayiv
 - slug: milano
   geonameid: '3173435'
   name: Milano
@@ -7765,7 +7693,7 @@
   lat: 43.3433
   lng: 17.8081
   timezone: Europe/Sarajevo
-  primary_lang: hr
+  primary_lang: null
   aliases: []
 - slug: mostoles
   geonameid: '3116025'
@@ -7782,9 +7710,9 @@
   timezone: Europe/Madrid
   primary_lang: es
   aliases: []
-- slug: muelheim-an-der-ruhr
+- slug: muelheim-ruhr
   geonameid: '2867838'
-  name: Mülheim an der Ruhr
+  name: Mülheim (Ruhr)
   name_en: Mülheim
   asciiname: Muelheim
   country: DE
@@ -7902,7 +7830,22 @@
   lat: 50.4264
   lng: 30.3744
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
+  aliases: []
+- slug: mykolayiv
+  geonameid: '700569'
+  name: Mykolayiv
+  name_en: Mykolayiv
+  asciiname: Mykolayiv
+  country: UA
+  country_name: Ukraine
+  admin1: '16'
+  region: europe
+  population: 470011
+  lat: 46.9763
+  lng: 31.993
+  timezone: Europe/Kyiv
+  primary_lang: null
   aliases: []
 - slug: mytishchi
   geonameid: '523812'
@@ -8235,7 +8178,7 @@
   lat: 47.5683
   lng: 34.3913
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: nimes
   geonameid: '2990363'
@@ -8280,7 +8223,7 @@
   lat: 43.3247
   lng: 21.9033
   timezone: Europe/Belgrade
-  primary_lang: hu
+  primary_lang: null
   aliases: []
 - slug: nizhnekamsk
   geonameid: '521118'
@@ -8433,6 +8376,21 @@
   timezone: Europe/Rome
   primary_lang: it
   aliases: []
+- slug: novi-sad
+  geonameid: '3194360'
+  name: Novi Sad
+  name_en: Novi Sad
+  asciiname: Novi Sad
+  country: RS
+  country_name: Serbia
+  admin1: VO
+  region: europe
+  population: 215400
+  lat: 45.2517
+  lng: 19.8369
+  timezone: Europe/Belgrade
+  primary_lang: null
+  aliases: []
 - slug: novo-peredelkino
   geonameid: '511510'
   name: Novo-Peredelkino
@@ -8581,7 +8539,7 @@
   lat: 51.4893
   lng: 31.2563
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: novyye-cheremushki
   geonameid: '517161'
@@ -8672,7 +8630,7 @@
   lat: 48.4755
   lng: 35.1167
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: oberhausen
   geonameid: '2860410'
@@ -8717,7 +8675,7 @@
   lat: 50.5132
   lng: 30.5055
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: ochakovo-matveyevskoye
   geonameid: '516264'
@@ -8749,9 +8707,9 @@
   timezone: Europe/Copenhagen
   primary_lang: en
   aliases: []
-- slug: odessa
+- slug: odesa
   geonameid: '698740'
-  name: Odessa
+  name: Odesa
   name_en: Odesa
   asciiname: Odesa
   country: UA
@@ -8762,9 +8720,8 @@
   lat: 46.4857
   lng: 30.7438
   timezone: Europe/Kyiv
-  primary_lang: pl
-  aliases:
-  - odesa
+  primary_lang: null
+  aliases: []
 - slug: odintsovo
   geonameid: '516215'
   name: Odintsovo
@@ -8885,7 +8842,7 @@
   lat: 47.9679
   lng: 37.8034
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: oleksiyivka
   geonameid: '12500938'
@@ -8900,7 +8857,7 @@
   lat: 50.0452
   lng: 36.1932
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: olsztyn
   geonameid: '763166'
@@ -9234,22 +9191,6 @@
   timezone: Europe/Berlin
   primary_lang: de
   aliases: []
-- slug: pado
-  geonameid: '696877'
-  name: Padół
-  name_en: Podil
-  asciiname: Podil
-  country: UA
-  country_name: Ukraine
-  admin1: '12'
-  region: europe
-  population: 198123
-  lat: 50.4694
-  lng: 30.5163
-  timezone: Europe/Kyiv
-  primary_lang: pl
-  aliases:
-  - podil
 - slug: padova
   geonameid: '3171728'
   name: Padova
@@ -9568,9 +9509,9 @@
   timezone: Europe/Athens
   primary_lang: en
   aliases: []
-- slug: pawohrad
+- slug: pavlohrad
   geonameid: '697889'
-  name: Pawłohrad
+  name: Pavlohrad
   name_en: Pavlohrad
   asciiname: Pavlohrad
   country: UA
@@ -9581,9 +9522,8 @@
   lat: 48.5321
   lng: 35.8688
   timezone: Europe/Kyiv
-  primary_lang: pl
-  aliases:
-  - pavlohrad
+  primary_lang: null
+  aliases: []
 - slug: pechersk
   geonameid: '13535745'
   name: Pechersk
@@ -9597,7 +9537,7 @@
   lat: 50.4444
   lng: 30.5235
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: pecs
   geonameid: '3046526'
@@ -9915,6 +9855,21 @@
   timezone: Europe/Bucharest
   primary_lang: ro
   aliases: []
+- slug: plovdiv
+  geonameid: '728193'
+  name: Plovdiv
+  name_en: Plovdiv
+  asciiname: Plovdiv
+  country: BG
+  country_name: Bulgaria
+  admin1: '51'
+  region: europe
+  population: 329489
+  lat: 42.1539
+  lng: 24.75
+  timezone: Europe/Sofia
+  primary_lang: null
+  aliases: []
 - slug: plymouth
   geonameid: '2640194'
   name: Plymouth
@@ -9974,7 +9929,22 @@
   lat: 42.4412
   lng: 19.2631
   timezone: Europe/Podgorica
-  primary_lang: hu
+  primary_lang: null
+  aliases: []
+- slug: podil
+  geonameid: '696877'
+  name: Podil
+  name_en: Podil
+  asciiname: Podil
+  country: UA
+  country_name: Ukraine
+  admin1: '12'
+  region: europe
+  population: 198123
+  lat: 50.4694
+  lng: 30.5163
+  timezone: Europe/Kyiv
+  primary_lang: null
   aliases: []
 - slug: podolsk
   geonameid: '508101'
@@ -9989,6 +9959,21 @@
   lat: 55.4242
   lng: 37.5547
   timezone: Europe/Moscow
+  primary_lang: null
+  aliases: []
+- slug: poltava
+  geonameid: '696643'
+  name: Poltava
+  name_en: Poltava
+  asciiname: Poltava
+  country: UA
+  country_name: Ukraine
+  admin1: '18'
+  region: europe
+  population: 279593
+  lat: 49.5892
+  lng: 34.5537
+  timezone: Europe/Kyiv
   primary_lang: null
   aliases: []
 - slug: poole
@@ -10036,22 +10021,6 @@
   timezone: Europe/London
   primary_lang: en
   aliases: []
-- slug: potawa
-  geonameid: '696643'
-  name: Połtawa
-  name_en: Poltava
-  asciiname: Poltava
-  country: UA
-  country_name: Ukraine
-  admin1: '18'
-  region: europe
-  population: 279593
-  lat: 49.5892
-  lng: 34.5537
-  timezone: Europe/Kyiv
-  primary_lang: pl
-  aliases:
-  - poltava
 - slug: potsdam
   geonameid: '2852458'
   name: Potsdam
@@ -10095,7 +10064,7 @@
   lat: 50.4026
   lng: 30.6235
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: praga-poudnie
   geonameid: '6545348'
@@ -10156,7 +10125,7 @@
   lat: 47.115
   lng: 37.5852
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: prenzlauer-berg
   geonameid: '2852217'
@@ -10265,22 +10234,6 @@
   timezone: Europe/Moscow
   primary_lang: null
   aliases: []
-- slug: pucela
-  geonameid: '3106672'
-  name: Pucela
-  name_en: Valladolid
-  asciiname: Valladolid
-  country: ES
-  country_name: Spain
-  admin1: '55'
-  region: europe
-  population: 300618
-  lat: 41.6554
-  lng: -4.7235
-  timezone: Europe/Madrid
-  primary_lang: es
-  aliases:
-  - valladolid
 - slug: puente-de-vallecas
   geonameid: '3112737'
   name: Puente de Vallecas
@@ -10399,7 +10352,7 @@
   lat: 49.9435
   lng: 36.3696
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: reading
   geonameid: '2639577'
@@ -10446,9 +10399,9 @@
   timezone: Europe/Berlin
   primary_lang: de
   aliases: []
-- slug: reggio-di-calabria
+- slug: reggio-calabria
   geonameid: '2523630'
-  name: Reggio di Calabria
+  name: Reggio Calabria
   name_en: Reggio Calabria
   asciiname: Reggio Calabria
   country: IT
@@ -10460,8 +10413,7 @@
   lng: 15.6613
   timezone: Europe/Rome
   primary_lang: it
-  aliases:
-  - reggio-calabria
+  aliases: []
 - slug: reggio-nellemilia
   geonameid: '3169522'
   name: Reggio nell'Emilia
@@ -10570,8 +10522,8 @@
   aliases: []
 - slug: reykjavik
   geonameid: '3413829'
-  name: Reykjavík
-  name_en: Reykjavík
+  name: Reykjavik
+  name_en: Reykjavik
   asciiname: Reykjavik
   country: IS
   country_name: Iceland
@@ -10627,6 +10579,21 @@
   lng: 12.5653
   timezone: Europe/Rome
   primary_lang: it
+  aliases: []
+- slug: rivne
+  geonameid: '695594'
+  name: Rivne
+  name_en: Rivne
+  asciiname: Rivne
+  country: UA
+  country_name: Ukraine
+  admin1: '19'
+  region: europe
+  population: 243873
+  lat: 50.6204
+  lng: 26.237
+  timezone: Europe/Kyiv
+  primary_lang: null
   aliases: []
 - slug: rodenkirchen
   geonameid: '8593863'
@@ -10734,22 +10701,6 @@
   timezone: Europe/Paris
   primary_lang: fr
   aliases: []
-- slug: rowne
-  geonameid: '695594'
-  name: Równe
-  name_en: Rivne
-  asciiname: Rivne
-  country: UA
-  country_name: Ukraine
-  admin1: '19'
-  region: europe
-  population: 243873
-  lat: 50.6204
-  lng: 26.237
-  timezone: Europe/Kyiv
-  primary_lang: pl
-  aliases:
-  - rivne
 - slug: rubtsovsk
   geonameid: '1493467'
   name: Rubtsovsk
@@ -10780,9 +10731,9 @@
   timezone: Europe/Warsaw
   primary_lang: pl
   aliases: []
-- slug: ruscuk
+- slug: ruse
   geonameid: '727523'
-  name: Rusçuk
+  name: Ruse
   name_en: Rousse
   asciiname: Ruse
   country: BG
@@ -10793,7 +10744,7 @@
   lat: 43.8487
   lng: 25.9534
   timezone: Europe/Sofia
-  primary_lang: tr
+  primary_lang: null
   aliases:
   - rousse
 - slug: rutchenkivskyi
@@ -10809,12 +10760,12 @@
   lat: 47.976
   lng: 37.6968
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: ryazan
   geonameid: '500096'
   name: Ryazan’
-  name_en: Ryazan'
+  name_en: Ryazan
   asciiname: Ryazan'
   country: RU
   country_name: Russia
@@ -10964,7 +10915,7 @@
 - slug: saint-petersburg
   geonameid: '498817'
   name: Saint Petersburg
-  name_en: Peterburg
+  name_en: Saint Petersburg
   asciiname: Saint Petersburg
   country: RU
   country_name: Russia
@@ -10975,8 +10926,7 @@
   lng: 30.3141
   timezone: Europe/Moscow
   primary_lang: null
-  aliases:
-  - peterburg
+  aliases: []
 - slug: saint-quentin-en-yvelines
   geonameid: '8533870'
   name: Saint-Quentin-en-Yvelines
@@ -11082,7 +11032,7 @@
   lat: 50.0221
   lng: 36.349
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: salzburg
   geonameid: '2766824'
@@ -11233,7 +11183,7 @@
   lat: 43.8486
   lng: 18.3564
   timezone: Europe/Sarajevo
-  primary_lang: hr
+  primary_lang: null
   aliases: []
 - slug: saransk
   geonameid: '498698'
@@ -11466,6 +11416,21 @@
   timezone: Europe/Lisbon
   primary_lang: pt
   aliases: []
+- slug: sevastopol
+  geonameid: '694423'
+  name: Sevastopol
+  name_en: Sevastopol
+  asciiname: Sevastopol
+  country: UA
+  country_name: Ukraine
+  admin1: '20'
+  region: europe
+  population: 547820
+  lat: 44.608
+  lng: 33.5213
+  timezone: Europe/Simferopol
+  primary_lang: null
+  aliases: []
 - slug: severnyy
   geonameid: '496348'
   name: Severnyy
@@ -11514,7 +11479,7 @@
 - slug: sevilla
   geonameid: '2510911'
   name: Sevilla
-  name_en: Sevilla
+  name_en: Seville
   asciiname: Sevilla
   country: ES
   country_name: Spain
@@ -11525,23 +11490,8 @@
   lng: -5.9732
   timezone: Europe/Madrid
   primary_lang: es
-  aliases: []
-- slug: sewastopol
-  geonameid: '694423'
-  name: Sewastopol
-  name_en: Sevastopol
-  asciiname: Sevastopol
-  country: UA
-  country_name: Ukraine
-  admin1: '20'
-  region: europe
-  population: 547820
-  lat: 44.608
-  lng: 33.5213
-  timezone: Europe/Simferopol
-  primary_lang: pl
   aliases:
-  - sevastopol
+  - seville
 - slug: shakhty
   geonameid: '496015'
   name: Shakhty
@@ -11615,7 +11565,7 @@
   lat: 50.4641
   lng: 30.4658
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: shevchenko
   geonameid: '13561779'
@@ -11630,24 +11580,8 @@
   lat: 49.5645
   lng: 34.5387
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
-- slug: shkupi
-  geonameid: '785842'
-  name: Shkupi
-  name_en: Skopje
-  asciiname: Skopje
-  country: MK
-  country_name: North Macedonia
-  admin1: F6
-  region: europe
-  population: 474889
-  lat: 41.9965
-  lng: 21.4314
-  timezone: Europe/Skopje
-  primary_lang: sq
-  aliases:
-  - skopje
 - slug: shulyavka
   geonameid: '13580130'
   name: Shulyavka
@@ -11661,7 +11595,7 @@
   lat: 50.4536
   lng: 30.4531
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: sibiu
   geonameid: '667268'
@@ -11692,6 +11626,21 @@
   lng: 8.0243
   timezone: Europe/Berlin
   primary_lang: de
+  aliases: []
+- slug: simferopol
+  geonameid: '693805'
+  name: Simferopol
+  name_en: Simferopol
+  asciiname: Simferopol
+  country: UA
+  country_name: Ukraine
+  admin1: '11'
+  region: europe
+  population: 336460
+  lat: 44.9572
+  lng: 34.1108
+  timezone: Europe/Simferopol
+  primary_lang: null
   aliases: []
 - slug: simmering
   geonameid: '2765028'
@@ -11724,6 +11673,21 @@
   primary_lang: it
   aliases:
   - syracuse
+- slug: skopje
+  geonameid: '785842'
+  name: Skopje
+  name_en: Skopje
+  asciiname: Skopje
+  country: MK
+  country_name: North Macedonia
+  admin1: F6
+  region: europe
+  population: 474889
+  lat: 41.9965
+  lng: 21.4314
+  timezone: Europe/Skopje
+  primary_lang: null
+  aliases: []
 - slug: slough
   geonameid: '2637627'
   name: Slough
@@ -11738,6 +11702,21 @@
   lng: -0.5954
   timezone: Europe/London
   primary_lang: en
+  aliases: []
+- slug: slovyansk
+  geonameid: '693468'
+  name: Slovyansk
+  name_en: Slovyansk
+  asciiname: Slovyansk
+  country: UA
+  country_name: Ukraine
+  admin1: '05'
+  region: europe
+  population: 105141
+  lat: 48.8497
+  lng: 37.5974
+  timezone: Europe/Kyiv
+  primary_lang: null
   aliases: []
 - slug: smolensk
   geonameid: '491687'
@@ -11767,7 +11746,7 @@
   lat: 48.0144
   lng: 37.7359
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: sochi
   geonameid: '491422'
@@ -11799,9 +11778,9 @@
   timezone: Europe/Stockholm
   primary_lang: sv
   aliases: []
-- slug: sofya
+- slug: sofia
   geonameid: '727011'
-  name: Sofya
+  name: Sofia
   name_en: Sofia
   asciiname: Sofia
   country: BG
@@ -11812,9 +11791,8 @@
   lat: 42.6975
   lng: 23.3241
   timezone: Europe/Sofia
-  primary_lang: tr
-  aliases:
-  - sofia
+  primary_lang: null
+  aliases: []
 - slug: solihull
   geonameid: '2637546'
   name: Solihull
@@ -11903,7 +11881,7 @@
   lat: 50.4284
   lng: 30.4521
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: sosnowiec
   geonameid: '3085128'
@@ -11950,22 +11928,6 @@
   timezone: Europe/London
   primary_lang: en
   aliases: []
-- slug: sowiansk
-  geonameid: '693468'
-  name: Słowiańsk
-  name_en: Slovyansk
-  asciiname: Slovyansk
-  country: UA
-  country_name: Ukraine
-  admin1: '05'
-  region: europe
-  population: 105141
-  lat: 48.8497
-  lng: 37.5974
-  timezone: Europe/Kyiv
-  primary_lang: pl
-  aliases:
-  - slovyansk
 - slug: split
   geonameid: '3190261'
   name: Split
@@ -11995,6 +11957,21 @@
   lng: -2.7333
   timezone: Europe/London
   primary_lang: en
+  aliases: []
+- slug: stara-zagora
+  geonameid: '726848'
+  name: Stara Zagora
+  name_en: Stara Zagora
+  asciiname: Stara Zagora
+  country: BG
+  country_name: Bulgaria
+  admin1: '59'
+  region: europe
+  population: 121582
+  lat: 42.432
+  lng: 25.6426
+  timezone: Europe/Sofia
+  primary_lang: null
   aliases: []
 - slug: staryy-oskol
   geonameid: '487928'
@@ -12147,6 +12124,21 @@
   timezone: Europe/Berlin
   primary_lang: de
   aliases: []
+- slug: subotica
+  geonameid: '3189595'
+  name: Subotica
+  name_en: Subotica
+  asciiname: Subotica
+  country: RS
+  country_name: Serbia
+  admin1: VO
+  region: europe
+  population: 100000
+  lat: 46.1
+  lng: 19.6667
+  timezone: Europe/Belgrade
+  primary_lang: null
+  aliases: []
 - slug: sumy
   geonameid: '692194'
   name: Sumy
@@ -12160,7 +12152,7 @@
   lat: 50.9174
   lng: 34.7991
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: sunderland
   geonameid: '2636531'
@@ -12235,7 +12227,7 @@
   lat: 50.4634
   lng: 30.3461
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: swansea
   geonameid: '2636432'
@@ -12280,7 +12272,7 @@
   lat: 49.7943
   lng: 24.0628
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: syktyvkar
   geonameid: '485239'
@@ -12297,22 +12289,6 @@
   timezone: Europe/Moscow
   primary_lang: null
   aliases: []
-- slug: symferopol
-  geonameid: '693805'
-  name: Symferopol
-  name_en: Simferopol
-  asciiname: Simferopol
-  country: UA
-  country_name: Ukraine
-  admin1: '11'
-  region: europe
-  population: 336460
-  lat: 44.9572
-  lng: 34.1108
-  timezone: Europe/Simferopol
-  primary_lang: pl
-  aliases:
-  - simferopol
 - slug: syzran
   geonameid: '484972'
   name: Syzran
@@ -12328,22 +12304,6 @@
   timezone: Europe/Samara
   primary_lang: null
   aliases: []
-- slug: szabadka
-  geonameid: '3189595'
-  name: Szabadka
-  name_en: Subotica
-  asciiname: Subotica
-  country: RS
-  country_name: Serbia
-  admin1: VO
-  region: europe
-  population: 100000
-  lat: 46.1
-  lng: 19.6667
-  timezone: Europe/Belgrade
-  primary_lang: hu
-  aliases:
-  - subotica
 - slug: szczecin
   geonameid: '3083829'
   name: Szczecin
@@ -12509,22 +12469,6 @@
   timezone: Europe/Bucharest
   primary_lang: ro
   aliases: []
-- slug: tarnopol
-  geonameid: '691650'
-  name: Tarnopol
-  name_en: Ternopil
-  asciiname: Ternopil
-  country: UA
-  country_name: Ukraine
-  admin1: '22'
-  region: europe
-  population: 225238
-  lat: 49.554
-  lng: 25.5907
-  timezone: Europe/Kyiv
-  primary_lang: pl
-  aliases:
-  - ternopil
 - slug: tarnow
   geonameid: '757026'
   name: Tarnów
@@ -12615,6 +12559,21 @@
   timezone: Europe/Rome
   primary_lang: it
   aliases: []
+- slug: ternopil
+  geonameid: '691650'
+  name: Ternopil
+  name_en: Ternopil
+  asciiname: Ternopil
+  country: UA
+  country_name: Ukraine
+  admin1: '22'
+  region: europe
+  population: 225238
+  lat: 49.554
+  lng: 25.5907
+  timezone: Europe/Kyiv
+  primary_lang: null
+  aliases: []
 - slug: terrassa
   geonameid: '3108286'
   name: Terrassa
@@ -12630,9 +12589,9 @@
   timezone: Europe/Madrid
   primary_lang: es
   aliases: []
-- slug: tetuan-de-las-victorias
+- slug: tetuan
   geonameid: '3108118'
-  name: Tetuán de las Victorias
+  name: Tetuán
   name_en: Tetuán de las Victorias
   asciiname: Tetuan de las Victorias
   country: ES
@@ -12644,7 +12603,8 @@
   lng: -3.6975
   timezone: Europe/Madrid
   primary_lang: es
-  aliases: []
+  aliases:
+  - tetuan-de-las-victorias
 - slug: thessaloniki
   geonameid: '734077'
   name: Thessaloniki
@@ -12989,7 +12949,7 @@
   lat: 48.3024
   lng: 38.0316
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: tsentralnyi
   geonameid: '13607722'
@@ -13004,7 +12964,7 @@
   lat: 47.0983
   lng: 37.5484
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: tula
   geonameid: '480562'
@@ -13049,7 +13009,7 @@
   lat: 44.5384
   lng: 18.6671
   timezone: Europe/Sarajevo
-  primary_lang: hr
+  primary_lang: null
   aliases: []
 - slug: tver
   geonameid: '480060'
@@ -13099,7 +13059,7 @@
 - slug: tyumen
   geonameid: '1488754'
   name: Tyumen
-  name_en: Tyumen'
+  name_en: Tyumen
   asciiname: Tyumen
   country: RU
   country_name: Russia
@@ -13111,22 +13071,6 @@
   timezone: Asia/Yekaterinburg
   primary_lang: null
   aliases: []
-- slug: uck
-  geonameid: '702569'
-  name: Łuck
-  name_en: Lutsk
-  asciiname: Lutsk
-  country: UA
-  country_name: Ukraine
-  admin1: '24'
-  region: europe
-  population: 215986
-  lat: 50.7578
-  lng: 25.3502
-  timezone: Europe/Kyiv
-  primary_lang: pl
-  aliases:
-  - lutsk
 - slug: udine
   geonameid: '3165072'
   name: Udine
@@ -13157,22 +13101,6 @@
   timezone: Asia/Yekaterinburg
   primary_lang: null
   aliases: []
-- slug: ugansk
-  geonameid: '702658'
-  name: Ługańsk
-  name_en: Luhansk
-  asciiname: Luhansk
-  country: UA
-  country_name: Ukraine
-  admin1: '14'
-  region: europe
-  population: 397677
-  lat: 48.5681
-  lng: 39.3055
-  timezone: Europe/Kyiv
-  primary_lang: pl
-  aliases:
-  - luhansk
 - slug: ujbuda
   geonameid: '7284824'
   name: Újbuda
@@ -13203,22 +13131,6 @@
   timezone: Europe/Budapest
   primary_lang: hu
   aliases: []
-- slug: ujvidek
-  geonameid: '3194360'
-  name: Újvidék
-  name_en: Novi Sad
-  asciiname: Novi Sad
-  country: RS
-  country_name: Serbia
-  admin1: VO
-  region: europe
-  population: 215400
-  lat: 45.2517
-  lng: 19.8369
-  timezone: Europe/Belgrade
-  primary_lang: hu
-  aliases:
-  - novi-sad
 - slug: ukhta
   geonameid: '479411'
   name: Ukhta
@@ -13384,9 +13296,9 @@
   timezone: Europe/Amsterdam
   primary_lang: nl
   aliases: []
-- slug: uzhorod
+- slug: uzhhorod
   geonameid: '690548'
-  name: Użhorod
+  name: Uzhhorod
   name_en: Uzhhorod
   asciiname: Uzhhorod
   country: UA
@@ -13397,9 +13309,8 @@
   lat: 48.6242
   lng: 22.2947
   timezone: Europe/Kyiv
-  primary_lang: pl
-  aliases:
-  - uzhhorod
+  primary_lang: null
+  aliases: []
 - slug: vaesteraas
   geonameid: '2664454'
   name: Västerås
@@ -13431,6 +13342,21 @@
   primary_lang: es
   aliases:
   - valencia
+- slug: valladolid
+  geonameid: '3106672'
+  name: Valladolid
+  name_en: Valladolid
+  asciiname: Valladolid
+  country: ES
+  country_name: Spain
+  admin1: '55'
+  region: europe
+  population: 300618
+  lat: 41.6554
+  lng: -4.7235
+  timezone: Europe/Madrid
+  primary_lang: es
+  aliases: []
 - slug: vantaa
   geonameid: '632453'
   name: Vantaa
@@ -13459,7 +13385,7 @@
   lat: 43.2191
   lng: 27.9102
   timezone: Europe/Sofia
-  primary_lang: tr
+  primary_lang: null
   aliases: []
 - slug: vasylevsky-ostrov
   geonameid: '8504949'
@@ -13535,7 +13461,7 @@
   lat: 48.5857
   lng: 39.3716
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: verona
   geonameid: '3164527'
@@ -13610,7 +13536,7 @@
   lat: 48.5433
   lng: 39.282
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: villaverde
   geonameid: '3104748'
@@ -13657,6 +13583,22 @@
   timezone: Europe/Vilnius
   primary_lang: lt
   aliases: []
+- slug: vinnytsya
+  geonameid: '689558'
+  name: Vinnytsya
+  name_en: Vinnytsia
+  asciiname: Vinnytsya
+  country: UA
+  country_name: Ukraine
+  admin1: '23'
+  region: europe
+  population: 430091
+  lat: 49.2322
+  lng: 28.4687
+  timezone: Europe/Kyiv
+  primary_lang: null
+  aliases:
+  - vinnytsia
 - slug: viseu
   geonameid: '2732265'
   name: Viseu
@@ -13852,7 +13794,7 @@
   lat: 50.5114
   lng: 30.6025
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases:
   - vyhurivshchyna-troieshchyna
 - slug: vykhino-zhulebino
@@ -13960,9 +13902,9 @@
   timezone: Europe/London
   primary_lang: en
   aliases: []
-- slug: warsaw
+- slug: warszawa
   geonameid: '756135'
-  name: Warsaw
+  name: Warszawa
   name_en: Warsaw
   asciiname: Warsaw
   country: PL
@@ -13974,7 +13916,8 @@
   lng: 21.0118
   timezone: Europe/Warsaw
   primary_lang: pl
-  aliases: []
+  aliases:
+  - warsaw
 - slug: watford
   geonameid: '2634677'
   name: Watford
@@ -14066,22 +14009,6 @@
   timezone: Europe/Berlin
   primary_lang: de
   aliases: []
-- slug: winnica
-  geonameid: '689558'
-  name: Winnica
-  name_en: Vinnytsia
-  asciiname: Vinnytsya
-  country: UA
-  country_name: Ukraine
-  admin1: '23'
-  region: europe
-  population: 430091
-  lat: 49.2322
-  lng: 28.4687
-  timezone: Europe/Kyiv
-  primary_lang: pl
-  aliases:
-  - vinnytsia
 - slug: winterthur
   geonameid: '2657970'
   name: Winterthur
@@ -14172,6 +14099,22 @@
   timezone: Europe/London
   primary_lang: en
   aliases: []
+- slug: worcester-gb
+  geonameid: '2633563'
+  name: Worcester
+  name_en: Worcester
+  asciiname: Worcester
+  country: GB
+  country_name: United Kingdom
+  admin1: ENG
+  region: europe
+  population: 101659
+  lat: 52.1893
+  lng: -2.22
+  timezone: Europe/London
+  primary_lang: en
+  aliases:
+  - worcester
 - slug: worthing
   geonameid: '2633521'
   name: Worthing
@@ -14308,6 +14251,21 @@
   timezone: Europe/Moscow
   primary_lang: null
   aliases: []
+- slug: yevpatoriya
+  geonameid: '688105'
+  name: Yevpatoriya
+  name_en: Yevpatoriya
+  asciiname: Yevpatoriya
+  country: UA
+  country_name: Ukraine
+  admin1: '11'
+  region: europe
+  population: 107040
+  lat: 45.2009
+  lng: 33.3665
+  timezone: Europe/Simferopol
+  primary_lang: null
+  aliases: []
 - slug: york
   geonameid: '2633352'
   name: York
@@ -14398,9 +14356,9 @@
   timezone: Europe/Zagreb
   primary_lang: hr
   aliases: []
-- slug: zaporoze
+- slug: zaporizhzhya
   geonameid: '687700'
-  name: Zaporoże
+  name: Zaporizhzhya
   name_en: Zaporizhzhya
   asciiname: Zaporizhzhya
   country: UA
@@ -14411,13 +14369,12 @@
   lat: 47.8517
   lng: 35.1171
   timezone: Europe/Kyiv
-  primary_lang: pl
-  aliases:
-  - zaporizhzhya
+  primary_lang: null
+  aliases: []
 - slug: zaragoza
   geonameid: '3104324'
   name: Zaragoza
-  name_en: Saragossa
+  name_en: Zaragoza
   asciiname: Zaragoza
   country: ES
   country_name: Spain
@@ -14428,8 +14385,7 @@
   lng: -0.8773
   timezone: Europe/Madrid
   primary_lang: es
-  aliases:
-  - saragossa
+  aliases: []
 - slug: zarichnyi
   geonameid: '13607718'
   name: Zarichnyi
@@ -14443,7 +14399,7 @@
   lat: 50.9038
   lng: 34.8093
   timezone: Europe/Kyiv
-  primary_lang: pl
+  primary_lang: null
   aliases: []
 - slug: zelenograd
   geonameid: '463829'
@@ -14460,6 +14416,21 @@
   timezone: Europe/Moscow
   primary_lang: null
   aliases: []
+- slug: zemun
+  geonameid: '783920'
+  name: Zemun
+  name_en: Zemun
+  asciiname: Zemun
+  country: RS
+  country_name: Serbia
+  admin1: SE
+  region: europe
+  population: 155591
+  lat: 44.8458
+  lng: 20.4012
+  timezone: Europe/Belgrade
+  primary_lang: null
+  aliases: []
 - slug: zenica
   geonameid: '3186573'
   name: Zenica
@@ -14473,7 +14444,7 @@
   lat: 44.2017
   lng: 17.904
   timezone: Europe/Sarajevo
-  primary_lang: hr
+  primary_lang: null
   aliases: []
 - slug: zheleznodorozhnyy
   geonameid: '463355'
@@ -14505,6 +14476,21 @@
   timezone: Europe/Moscow
   primary_lang: null
   aliases: []
+- slug: zhytomyr
+  geonameid: '686967'
+  name: Zhytomyr
+  name_en: Zhytomyr
+  asciiname: Zhytomyr
+  country: UA
+  country_name: Ukraine
+  admin1: '27'
+  region: europe
+  population: 261624
+  lat: 50.2623
+  lng: 28.6791
+  timezone: Europe/Kyiv
+  primary_lang: null
+  aliases: []
 - slug: zielona-gora
   geonameid: '3080165'
   name: Zielona Góra
@@ -14520,22 +14506,6 @@
   timezone: Europe/Warsaw
   primary_lang: pl
   aliases: []
-- slug: zimony
-  geonameid: '783920'
-  name: Zimony
-  name_en: Zemun
-  asciiname: Zemun
-  country: RS
-  country_name: Serbia
-  admin1: SE
-  region: europe
-  population: 155591
-  lat: 44.8458
-  lng: 20.4012
-  timezone: Europe/Belgrade
-  primary_lang: hu
-  aliases:
-  - zemun
 - slug: zlatoust
   geonameid: '462444'
   name: Zlatoust
@@ -14627,22 +14597,6 @@
   timezone: Europe/Moscow
   primary_lang: null
   aliases: []
-- slug: zytomierz
-  geonameid: '686967'
-  name: Żytomierz
-  name_en: Zhytomyr
-  asciiname: Zhytomyr
-  country: UA
-  country_name: Ukraine
-  admin1: '27'
-  region: europe
-  population: 261624
-  lat: 50.2623
-  lng: 28.6791
-  timezone: Europe/Kyiv
-  primary_lang: pl
-  aliases:
-  - zhytomyr
 - slug: zyuzino
   geonameid: '461740'
   name: Zyuzino

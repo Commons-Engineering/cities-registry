@@ -6653,7 +6653,7 @@
 - slug: nacala
   geonameid: '1035025'
   name: Nacala
-  name_en: Cidade de Nacala
+  name_en: Nacala
   asciiname: Nacala
   country: MZ
   country_name: Mozambique
@@ -6664,8 +6664,7 @@
   lng: 40.6854
   timezone: Africa/Maputo
   primary_lang: pt
-  aliases:
-  - cidade-de-nacala
+  aliases: []
 - slug: nairobi
   geonameid: '184745'
   name: Nairobi
@@ -6995,7 +6994,7 @@
   lat: 20.9419
   lng: -17.0384
   timezone: Africa/Nouakchott
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: nouakchott
   geonameid: '2377450'
@@ -7010,7 +7009,7 @@
   lat: 18.0858
   lng: -15.9785
   timezone: Africa/Nouakchott
-  primary_lang: fr
+  primary_lang: null
   aliases: []
 - slug: nova-vida
   geonameid: '11592397'

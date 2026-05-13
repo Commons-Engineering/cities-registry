@@ -1826,7 +1826,7 @@
   aliases: []
 - slug: baghlan
   geonameid: '1147540'
-  name: Baghlan
+  name: Baghlān
   name_en: Baghlan
   asciiname: Baghlan
   country: AF
@@ -1837,7 +1837,7 @@
   lat: 36.1307
   lng: 68.7083
   timezone: Asia/Kabul
-  primary_lang: uz
+  primary_lang: null
   aliases: []
 - slug: bago
   geonameid: '1300466'
@@ -2173,6 +2173,21 @@
   timezone: Asia/Manila
   primary_lang: en
   aliases: []
+- slug: balkh
+  geonameid: '1147290'
+  name: Balkh
+  name_en: Balkh
+  asciiname: Balkh
+  country: AF
+  country_name: Afghanistan
+  admin1: '30'
+  region: asia-pacific
+  population: 114883
+  lat: 36.7563
+  lng: 66.8972
+  timezone: Asia/Kabul
+  primary_lang: null
+  aliases: []
 - slug: ballarat
   geonameid: '2177091'
   name: Ballarat
@@ -2218,22 +2233,6 @@
   timezone: Asia/Kolkata
   primary_lang: en
   aliases: []
-- slug: balx
-  geonameid: '1147290'
-  name: Balx
-  name_en: Balkh
-  asciiname: Balkh
-  country: AF
-  country_name: Afghanistan
-  admin1: '30'
-  region: asia-pacific
-  population: 114883
-  lat: 36.7563
-  lng: 66.8972
-  timezone: Asia/Kabul
-  primary_lang: uz
-  aliases:
-  - balkh
 - slug: ban-i-chang
   geonameid: '1157290'
   name: Ban I Chang
@@ -3195,7 +3194,7 @@
   lat: 41.6408
   lng: 41.6306
   timezone: Asia/Tbilisi
-  primary_lang: az
+  primary_lang: null
   aliases: []
 - slug: baturaja
   geonameid: '1649593'
@@ -4396,7 +4395,7 @@
   lat: 42.87
   lng: 74.59
   timezone: Asia/Bishkek
-  primary_lang: uz
+  primary_lang: null
   aliases: []
 - slug: bitung
   geonameid: '1648637'
@@ -4985,6 +4984,21 @@
   timezone: Asia/Kuala_Lumpur
   primary_lang: en
   aliases: []
+- slug: butuan
+  geonameid: '1722186'
+  name: Butuan
+  name_en: Butuan
+  asciiname: Butuan
+  country: PH
+  country_name: Philippines
+  admin1: '13'
+  region: asia-pacific
+  population: 309709
+  lat: 8.9492
+  lng: 125.5436
+  timezone: Asia/Manila
+  primary_lang: en
+  aliases: []
 - slug: butwal
   geonameid: '1283562'
   name: Butwal
@@ -5181,10 +5195,10 @@
   timezone: Asia/Manila
   primary_lang: en
   aliases: []
-- slug: caloocan-city
+- slug: caloocan
   geonameid: '1720151'
-  name: Caloocan City
-  name_en: Caloocan City
+  name: Caloocan
+  name_en: Caloocan
   asciiname: Caloocan
   country: PH
   country_name: Philippines
@@ -6834,22 +6848,6 @@
   timezone: Asia/Jakarta
   primary_lang: en
   aliases: []
-- slug: cidade-do-santo-nome-de-deus-de-macau
-  geonameid: '1821274'
-  name: Cidade do Santo Nome de Deus de Macau
-  name_en: Macao
-  asciiname: Macau
-  country: MO
-  country_name: Macao
-  admin1: '02'
-  region: asia-pacific
-  population: 649335
-  lat: 22.2006
-  lng: 113.5461
-  timezone: Asia/Macau
-  primary_lang: pt
-  aliases:
-  - macao
 - slug: cikampek
   geonameid: '1646698'
   name: Cikampek
@@ -7013,21 +7011,6 @@
   lat: -6.4856
   lng: 106.8819
   timezone: Asia/Jakarta
-  primary_lang: en
-  aliases: []
-- slug: city-of-butuan
-  geonameid: '1722186'
-  name: City of Butuan
-  name_en: City of Butuan
-  asciiname: Butuan
-  country: PH
-  country_name: Philippines
-  admin1: '13'
-  region: asia-pacific
-  population: 309709
-  lat: 8.9492
-  lng: 125.5436
-  timezone: Asia/Manila
   primary_lang: en
   aliases: []
 - slug: city-of-muntinlupa
@@ -9817,9 +9800,9 @@
   timezone: Asia/Manila
   primary_lang: en
   aliases: []
-- slug: gardiz
+- slug: gardez
   geonameid: '1141857'
-  name: Gardiz
+  name: Gardez
   name_en: Gardez
   asciiname: Gardez
   country: AF
@@ -9830,9 +9813,8 @@
   lat: 33.5974
   lng: 69.2259
   timezone: Asia/Kabul
-  primary_lang: uz
-  aliases:
-  - gardez
+  primary_lang: null
+  aliases: []
 - slug: garhi-khairo
   geonameid: '1174376'
   name: Garhi Khairo
@@ -9893,22 +9875,6 @@
   timezone: Asia/Dhaka
   primary_lang: en
   aliases: []
-- slug: gazna
-  geonameid: '1141269'
-  name: Gazna
-  name_en: Ghazni
-  asciiname: Ghazni
-  country: AF
-  country_name: Afghanistan
-  admin1: 08
-  region: asia-pacific
-  population: 141000
-  lat: 33.5539
-  lng: 68.421
-  timezone: Asia/Kabul
-  primary_lang: uz
-  aliases:
-  - ghazni
 - slug: geelong
   geonameid: '2165798'
   name: Geelong
@@ -10029,6 +9995,21 @@
   timezone: Asia/Kolkata
   primary_lang: en
   aliases: []
+- slug: ghazni
+  geonameid: '1141269'
+  name: Ghazni
+  name_en: Ghazni
+  asciiname: Ghazni
+  country: AF
+  country_name: Afghanistan
+  admin1: 08
+  region: asia-pacific
+  population: 141000
+  lat: 33.5539
+  lng: 68.421
+  timezone: Asia/Kabul
+  primary_lang: null
+  aliases: []
 - slug: ghotki
   geonameid: '1178456'
   name: Ghotki
@@ -10093,7 +10074,7 @@
 - slug: gifu
   geonameid: '1863641'
   name: Gifu
-  name_en: Gifu City
+  name_en: Gifu
   asciiname: Gifu
   country: JP
   country_name: Japan
@@ -10104,8 +10085,7 @@
   lng: 136.7604
   timezone: Asia/Tokyo
   primary_lang: null
-  aliases:
-  - gifu-city
+  aliases: []
 - slug: gijang
   geonameid: '1842966'
   name: Gijang
@@ -12050,7 +12030,7 @@
   aliases: []
 - slug: herat
   geonameid: '1140026'
-  name: Herat
+  name: Herāt
   name_en: Herat
   asciiname: Herat
   country: AF
@@ -12061,7 +12041,7 @@
   lat: 34.3482
   lng: 62.1997
   timezone: Asia/Kabul
-  primary_lang: uz
+  primary_lang: null
   aliases: []
 - slug: heshan
   geonameid: '1808316'
@@ -14213,6 +14193,21 @@
   timezone: Asia/Shanghai
   primary_lang: null
   aliases: []
+- slug: jalalabad
+  geonameid: '1139715'
+  name: Jalālābād
+  name_en: Jalalabad
+  asciiname: Jalalabad
+  country: AF
+  country_name: Afghanistan
+  admin1: '18'
+  region: asia-pacific
+  population: 271900
+  lat: 34.4265
+  lng: 70.4515
+  timezone: Asia/Kabul
+  primary_lang: null
+  aliases: []
 - slug: jalandhar
   geonameid: '1268782'
   name: Jalandhar
@@ -14258,39 +14253,6 @@
   timezone: Asia/Kolkata
   primary_lang: en
   aliases: []
-- slug: jalolobod
-  geonameid: '1139715'
-  name: Jalolobod
-  name_en: Jalalabad
-  asciiname: Jalalabad
-  country: AF
-  country_name: Afghanistan
-  admin1: '18'
-  region: asia-pacific
-  population: 271900
-  lat: 34.4265
-  lng: 70.4515
-  timezone: Asia/Kabul
-  primary_lang: uz
-  aliases:
-  - jalalabad
-- slug: jalolobod-kg
-  geonameid: '1528249'
-  name: Jalolobod
-  name_en: Manas
-  asciiname: Manas
-  country: KG
-  country_name: Kyrgyzstan
-  admin1: '03'
-  region: asia-pacific
-  population: 123239
-  lat: 40.945
-  lng: 72.9931
-  timezone: Asia/Bishkek
-  primary_lang: uz
-  aliases:
-  - jalolobod
-  - manas
 - slug: jalpaiguri
   geonameid: '1269388'
   name: Jalpāiguri
@@ -15647,6 +15609,21 @@
   timezone: Asia/Bangkok
   primary_lang: en
   aliases: []
+- slug: kabul
+  geonameid: '1138958'
+  name: Kabul
+  name_en: Kabul
+  asciiname: Kabul
+  country: AF
+  country_name: Afghanistan
+  admin1: '13'
+  region: asia-pacific
+  population: 4434550
+  lat: 34.5281
+  lng: 69.1723
+  timezone: Asia/Kabul
+  primary_lang: null
+  aliases: []
 - slug: kadapa
   geonameid: '1273800'
   name: Kadapa
@@ -16263,6 +16240,21 @@
   lng: 88.4285
   timezone: Asia/Kolkata
   primary_lang: en
+  aliases: []
+- slug: kandahar
+  geonameid: '1138336'
+  name: Kandahār
+  name_en: Kandahar
+  asciiname: Kandahar
+  country: AF
+  country_name: Afghanistan
+  admin1: '23'
+  region: asia-pacific
+  population: 523300
+  lat: 31.6133
+  lng: 65.7101
+  timezone: Asia/Kabul
+  primary_lang: null
   aliases: []
 - slug: kandy
   geonameid: '1241622'
@@ -16885,7 +16877,7 @@
 - slug: kawasaki
   geonameid: '1859642'
   name: Kawasaki
-  name_en: Kawasaki City
+  name_en: Kawasaki
   asciiname: Kawasaki
   country: JP
   country_name: Japan
@@ -16896,8 +16888,7 @@
   lng: 139.7172
   timezone: Asia/Tokyo
   primary_lang: null
-  aliases:
-  - kawasaki-city
+  aliases: []
 - slug: kazo
   geonameid: '1859586'
   name: Kazo
@@ -17515,22 +17506,6 @@
   timezone: Asia/Tokyo
   primary_lang: null
   aliases: []
-- slug: kobul
-  geonameid: '1138958'
-  name: Kobul
-  name_en: Kabul
-  asciiname: Kabul
-  country: AF
-  country_name: Afghanistan
-  admin1: '13'
-  region: asia-pacific
-  population: 4434550
-  lat: 34.5281
-  lng: 69.1723
-  timezone: Asia/Kabul
-  primary_lang: uz
-  aliases:
-  - kabul
 - slug: kochi
   geonameid: '1273874'
   name: Kochi
@@ -18328,6 +18303,21 @@
   timezone: Asia/Kolkata
   primary_lang: en
   aliases: []
+- slug: kunduz
+  geonameid: '1135689'
+  name: Kunduz
+  name_en: Kunduz
+  asciiname: Kunduz
+  country: AF
+  country_name: Afghanistan
+  admin1: '24'
+  region: asia-pacific
+  population: 161902
+  lat: 36.7289
+  lng: 68.857
+  timezone: Asia/Kabul
+  primary_lang: null
+  aliases: []
 - slug: kuningan
   geonameid: '1639094'
   name: Kuningan
@@ -18536,7 +18526,7 @@
   lat: 42.2679
   lng: 42.6946
   timezone: Asia/Tbilisi
-  primary_lang: az
+  primary_lang: null
   aliases: []
 - slug: kuwana
   geonameid: '11468429'
@@ -20252,6 +20242,22 @@
   timezone: Asia/Manila
   primary_lang: en
   aliases: []
+- slug: macau
+  geonameid: '1821274'
+  name: Macau
+  name_en: Macao
+  asciiname: Macau
+  country: MO
+  country_name: Macao
+  admin1: '02'
+  region: asia-pacific
+  population: 649335
+  lat: 22.2006
+  lng: 113.5461
+  timezone: Asia/Macau
+  primary_lang: null
+  aliases:
+  - macao
 - slug: macheng
   geonameid: '1801582'
   name: Macheng
@@ -20776,6 +20782,21 @@
   lng: 124.8489
   timezone: Asia/Makassar
   primary_lang: en
+  aliases: []
+- slug: manas
+  geonameid: '1528249'
+  name: Manas
+  name_en: Manas
+  asciiname: Manas
+  country: KG
+  country_name: Kyrgyzstan
+  admin1: '03'
+  region: asia-pacific
+  population: 123239
+  lat: 40.945
+  lng: 72.9931
+  timezone: Asia/Bishkek
+  primary_lang: null
   aliases: []
 - slug: mandalay
   geonameid: '1311874'
@@ -21454,9 +21475,9 @@
   timezone: Asia/Yangon
   primary_lang: null
   aliases: []
-- slug: mazar-i-sharif
+- slug: mazar-e-sharif
   geonameid: '1133616'
-  name: Mazar-i Sharif
+  name: Mazār-e Sharīf
   name_en: Mazari Sharif
   asciiname: Mazar-e Sharif
   country: AF
@@ -21467,7 +21488,7 @@
   lat: 36.709
   lng: 67.1109
   timezone: Asia/Kabul
-  primary_lang: uz
+  primary_lang: null
   aliases:
   - mazari-sharif
 - slug: medan
@@ -22933,7 +22954,7 @@
 - slug: nagoya
   geonameid: '1856057'
   name: Nagoya
-  name_en: Nagoya City
+  name_en: Nagoya
   asciiname: Nagoya
   country: JP
   country_name: Japan
@@ -22944,8 +22965,7 @@
   lng: 136.9064
   timezone: Asia/Tokyo
   primary_lang: null
-  aliases:
-  - nagoya-city
+  aliases: []
 - slug: nagpur
   geonameid: '1262180'
   name: Nagpur
@@ -24799,7 +24819,7 @@
   aliases: []
 - slug: osh
   geonameid: '1527534'
-  name: Oʻsh
+  name: Osh
   name_en: Osh
   asciiname: Osh
   country: KG
@@ -24810,7 +24830,7 @@
   lat: 40.5283
   lng: 72.7985
   timezone: Asia/Bishkek
-  primary_lang: uz
+  primary_lang: null
   aliases: []
 - slug: oshu
   geonameid: '6822184'
@@ -27159,22 +27179,6 @@
   timezone: Asia/Pyongyang
   primary_lang: null
   aliases: []
-- slug: qandahor
-  geonameid: '1138336'
-  name: Qandahor
-  name_en: Kandahar
-  asciiname: Kandahar
-  country: AF
-  country_name: Afghanistan
-  admin1: '23'
-  region: asia-pacific
-  population: 523300
-  lat: 31.6133
-  lng: 65.7101
-  timezone: Asia/Kabul
-  primary_lang: uz
-  aliases:
-  - kandahar
 - slug: qarshi
   geonameid: '1216311'
   name: Qarshi
@@ -27658,22 +27662,6 @@
   timezone: Asia/Shanghai
   primary_lang: null
   aliases: []
-- slug: qunduz
-  geonameid: '1135689'
-  name: Qunduz
-  name_en: Kunduz
-  asciiname: Kunduz
-  country: AF
-  country_name: Afghanistan
-  admin1: '24'
-  region: asia-pacific
-  population: 161902
-  lat: 36.7289
-  lng: 68.857
-  timezone: Asia/Kabul
-  primary_lang: uz
-  aliases:
-  - kunduz
 - slug: quthbullapur
   geonameid: '7302845'
   name: Quthbullapur
@@ -28454,7 +28442,7 @@
   lat: 41.5627
   lng: 44.9787
   timezone: Asia/Tbilisi
-  primary_lang: az
+  primary_lang: null
   aliases: []
 - slug: sa-dec
   geonameid: '1568212'
@@ -29454,10 +29442,10 @@
   timezone: Asia/Kolkata
   primary_lang: en
   aliases: []
-- slug: sejong-special-self-governing-city
+- slug: sejong
   geonameid: '11523293'
-  name: Sejong Special Self-Governing City
-  name_en: Sejong Special Self-Governing City
+  name: Sejong
+  name_en: Sejong
   asciiname: Sejong
   country: KR
   country_name: South Korea
@@ -31603,21 +31591,6 @@
   timezone: Asia/Kolkata
   primary_lang: en
   aliases: []
-- slug: special-region-of-yogyakarta
-  geonameid: '1621177'
-  name: Special Region of Yogyakarta
-  name_en: Special Region of Yogyakarta
-  asciiname: Yogyakarta
-  country: ID
-  country_name: Indonesia
-  admin1: '10'
-  region: asia-pacific
-  population: 373589
-  lat: -7.8014
-  lng: 110.3647
-  timezone: Asia/Jakarta
-  primary_lang: en
-  aliases: []
 - slug: sri-ganganagar
   geonameid: '1271685'
   name: Sri Ganganagar
@@ -32567,7 +32540,7 @@
   lat: 22.1558
   lng: 113.5569
   timezone: Asia/Macau
-  primary_lang: pt
+  primary_lang: null
   aliases: []
 - slug: taipei
   geonameid: '1668341'
@@ -33204,7 +33177,7 @@
 - slug: taoyuan
   geonameid: '6696918'
   name: Taoyuan
-  name_en: Taoyuan District
+  name_en: Taoyuan
   asciiname: Taoyuan
   country: TW
   country_name: Taiwan
@@ -33215,8 +33188,7 @@
   lng: 121.297
   timezone: Asia/Taipei
   primary_lang: null
-  aliases:
-  - taoyuan-district
+  aliases: []
 - slug: taozhou
   geonameid: '1793092'
   name: Taozhou
@@ -33440,7 +33412,7 @@
   lat: 41.6914
   lng: 44.8341
   timezone: Asia/Tbilisi
-  primary_lang: az
+  primary_lang: null
   aliases: []
 - slug: tebingtinggi
   geonameid: '1213500'
@@ -34917,10 +34889,10 @@
   timezone: Asia/Tokyo
   primary_lang: null
   aliases: []
-- slug: tuen-mun
+- slug: tuenmen
   geonameid: '1818446'
-  name: Tuen Mun
-  name_en: Tuen Mun
+  name: Tuenmen
+  name_en: Tuenmen
   asciiname: Tuen Mun
   country: HK
   country_name: Hong Kong
@@ -37954,6 +37926,21 @@
   lng: 108.6667
   timezone: Asia/Shanghai
   primary_lang: null
+  aliases: []
+- slug: yogyakarta
+  geonameid: '1621177'
+  name: Yogyakarta
+  name_en: Yogyakarta
+  asciiname: Yogyakarta
+  country: ID
+  country_name: Indonesia
+  admin1: '10'
+  region: asia-pacific
+  population: 373589
+  lat: -7.8014
+  lng: 110.3647
+  timezone: Asia/Jakarta
+  primary_lang: en
   aliases: []
 - slug: yokkaichi
   geonameid: '1848373'

@@ -173,6 +173,7 @@ with open(DATA_DIR / "alternateNamesV2.txt", encoding="utf-8") as f:
             "name": parts[3],
             "pref": parts[4] == "1",
             "short": parts[5] == "1",
+            "colloquial": parts[6] == "1",
             "historic": parts[7] == "1",
         })
 print(f"  Alternates loaded for {len(city_alts)} cities")
@@ -183,11 +184,16 @@ print(f"  Alternates loaded for {len(city_alts)} cities")
 # ---------------------------------------------------------------------------
 
 def pick_alt(alts, lang_code):
-    """Pick best alternate name for a given language, preferring non-historic, non-short, preferred."""
-    candidates = [a for a in alts if a["lang"] == lang_code and not a["historic"] and not a["short"]]
+    """Pick best alternate name for a given language. Excludes historic and
+    colloquial forms (which would put nicknames like "Los Madriles" ahead of
+    the canonical "Madrid"). Short names are KEPT — they are often the
+    canonical form. Preferred (isPreferredName) wins."""
+    candidates = [a for a in alts
+                  if a["lang"] == lang_code
+                  and not a["historic"]
+                  and not a.get("colloquial", False)]
     if not candidates:
         return None
-    # Preferred first, then any
     pref = [a for a in candidates if a["pref"]]
     return (pref[0] if pref else candidates[0])["name"]
 
@@ -222,20 +228,23 @@ for c in city_rows:
     alts = city_alts.get(geoid, [])
 
     # Pick the language used for the LOCAL display name and slug:
-    # - If country has English in its official languages AND English is not
-    #   the only Latin option, prefer English (covers ZA, IN, NG, KE, GH, MY,
-    #   SG, PH, MT, etc. — English is the lingua-franca-display)
-    # - Else: first Latin-script language in the country's official list
-    # - Else: no display-language (fall back to asciiname)
+    #   1. If English is in the country's official languages AND there are
+    #      multiple languages, prefer English (covers ZA, IN, NG, KE, GH, MY,
+    #      SG, PH, MT, etc. — English as lingua-franca-display)
+    #   2. Else: if the PRIMARY (first-listed) language uses Latin script,
+    #      use it (Germany→de, France→fr, Spain→es, …)
+    #   3. Else: fall back to asciiname (international romanisation —
+    #      Russia→Moscow, Ukraine→Kyiv, Japan→Tokyo, Egypt→Cairo, …)
+    #
+    # We deliberately do NOT walk down the country's language list looking
+    # for any Latin alt — that would pick e.g. Polish for Ukraine, which is
+    # wrong. Either the primary language is Latin, or we use asciiname.
     has_en = any(l == "en" for l in langs)
     display_lang = None
     if has_en and len(langs) > 1:
         display_lang = "en"
-    else:
-        for l in langs:
-            if l in LATIN_LANGS:
-                display_lang = l
-                break
+    elif langs and langs[0] in LATIN_LANGS:
+        display_lang = langs[0]
 
     local_name = None
     if display_lang:
